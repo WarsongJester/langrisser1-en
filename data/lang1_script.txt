@@ -1,0 +1,1830 @@
+# LANGRISSER I - dialogue / script.  Edit the text after each [n].
+# KEEP the [n] index and the {codes}.  {8}=new line  {7}=new page
+# {2}{3}{5}=game-inserted name/number (leave in place).  {{ }}=literal braces.
+# Do NOT add or remove [n] lines.  Then run:  apply <disc.bin> <this file>
+
+@@ S00 SEC5  (dialogue)  [67 messages]
+[0] King Illzach! The{8}castle has been{8}surrounded!
+[1] {2}, you must{8}flee and make for{8}Salrath.{6}{7}My old friend,{8}Hawking, will surely{8}grant us the aid we{8}need.{6}{7}Follow Narm out of{8}the castle. Quickly{8}now!
+[2] Father! What are you{8}saying?! You can't{8}fight alone!
+[3] Pay me no mind. I am{8}not so easily{8}felled.{6}{7}This is but a{8}precaution.
+[4] Arrr, they be makin'{8}their move!
+[5] Volkoff, I entrust{8}{2} to your care.
+[6] Yes, sire! I swear{8}to protect him with{8}my life!
+[7] Your Highness! You{8}must hurry before{8}the enemy arrives!
+[8] There is no time to{8}linger! Make haste{8}and follow Narm out{8}of the castle!{6}{7}Away with you!
+[9] See to it that the{8}wounded are tended{8}to at once. We{8}cannot afford any{6}{7}needless loss of{8}life!
+[10] Yes sir!
+[11] Commanders, if{8}you've been wounded,{8}make haste to seek{8}medical treatment as{6}{7}well.
+[12] I understand, your{8}majesty.
+[13] Guard your lives{8}well!
+[14] Ye can be sure of{8}that!
+[15] {2}, you must{8}depart now!
+[16] Father...
+[17] Highness, please,{8}you must hurry!
+[18] What is this{8}hesitation, {2}?!{6}{7}Everyone here offers{8}their lives for{8}yours; would you let{8}their sacrifice be{6}{7}in vain?
+[19] Your Highness, I beg{8}of you! It's suicide{8}to continue this{8}fight!{6}{7}Please, come here{8}quickly!
+[20] {2}, make haste!{8}Go!
+[21] {2}, I'll guide{8}you to safety.
+[22] But I'm worried{8}about my father...
+[23] Once you're safe,{8}I'll head back to{8}the castle and help{8}the king.
+[24] Okay. I'm counting{8}on you, Narm.{6}{7}After getting{8}reinforcements in{8}Salrath. I'll return{8}soon, I promise!
+[25] This is the end...{6}{7}Father...{8}everyone... I'm{8}sorry...
+[26] I've been gravely{8}wounded. My prince,{8}I must retreat.
+[27] {2}, quickly! You{8}must escape with{8}your life!
+[28] Avast! I be Captain{8}Taylor!{6}{7}Remember it, for it{8}be the last name{8}your landlubbin'{8}ears ever hear!
+[29] Captain Taylor!{6}{7}If you continue to{8}fight in that{8}condition, it would{8}be beyond rash!
+[30] Lay off, savvy?{8}There's still fight{8}in these bones!{6}{7}GRAAA-!
+[31] For Lady Jessica!{8}Death before{8}dishonor! We can't{8}die here!
+[32] I cannot let you go{8}any further.
+[33] Ah...!
+[34] Someone! Cover Lady{8}Jessica. Escort her{8}to the rear!
+[35] Prince Ledin!
+[36] Hurry my prince,{8}over here!
+[37] Highness! Make{8}haste! We cannot{8}linger; they'll have{8}us surrounded at any{6}{7}moment!
+[38] Lady Narm!
+[39] Urk!{6}{7}Un... till the{8}prince comes... I...{8}can't fall...
+[40] Narm!!!
+[41] Kossel, you're not a{8}young man anymore.{8}Don't overtax{8}yourself!
+[42] Heh. I ain't done{8}yet.{6}{7}These youngsters{8}still got a ways to{8}go before they can{8}keep up with me.
+[43] Tch. Don't make a{8}habit of messin'{8}with your elders,{8}kid--- you might not{6}{7}like how it ends.
+[44] Father Kossel!
+[45] Ungh!{6}{7}Heh... maybe I have{8}gotten too old for{8}this...
+[46] It's dangerous here.{6}{7}Hurry and retreat!
+[47] Hate to admit it,{8}but you're right.
+[48] Have a taste of our{8}power!{6}{7}Troops, seize the{8}castle!
+[49] Hmph!{6}{7}How dare you mock my{8}strength!
+[50] I'll have to{8}retreat... but I{8}won't forget about{8}this battle!
+[51] Resistance is{8}futile! Just{8}surrender already!
+[52] Hah hah hah hah{8}haah!
+[53] Damn you!{6}{7}I've gotta pull{8}out... but I'll have{8}your head next time!
+[54] You must have some{8}real guts to try and{8}confront me!
+[55] Lord Digos, I've{8}failed you...
+[56] Arrr, ya'll be some{8}ignorant fools,{8}ain'cha?
+[57] For the glory of the{8}Dalsis Empire!
+[58] Ignorant fool! Why{8}do you even bother{8}trying to resist{8}me?!
+[59] It's indeed{8}impressive that you{8}managed to best me.{6}{7}However. backup{8}troops are on{8}standby and awaiting{8}the second strike.{6}{7}So then, I'll be{8}back soon. Count on{8}it...{6}{7}Ha ha ha ha ha!
+[60] We may have repelled{8}them for now, but{8}their second wave{8}will attack soon.{6}{7}I must to hurry to{8}Duke Hawking to{8}gather{8}reinforcements from{6}{7}Salrath.
+[61] We can't waste any{8}more time!{6}{7}Let's crush them in{8}one fell swoop!
+[62] Have their main{8}forces already{8}started to move?!
+[63] Damn you Digos!{8}Langrisser shall{8}never be yours!
+[64] 
+[65] 
+[66] 
+
+@@ S00 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] {5}- Death of {2}
+[3] {5}- Ledin reaches{6}{7}Narm
+[4] {5}- Defeat of all{6}{7}enemies
+[5] 
+[6] {5}- Death of Narm
+[7] 
+[8] 
+
+@@ S00 SEC7  (summary)  [1 messages]
+[0] Scenario-01 "Flight{8}from Baldea"{6}{7}Since ancient times,{8}the holy sword,{8}Langrisser, has been{8}said to give its{8}wielder unlimited{8}power.{6}{7}To obtain the sword,{8}which lay under the{8}protection of the{8}Baldea royal family,{8}Kaiser Digos of the{8}Dalsis Empire{6}{7}encircled Baldea{8}castle with several{8}large platoons.{6}{7}The magic of Digos'{8}court magician dyed{8}the castle red with{8}blood.{6}{7}Winning Conditions -{8}Ledin reaches Narm -{8}Defeat of all enemies{8}Losing Conditions -{8}Death of Ledin - Death{8}of Narm{6}{7}
+
+@@ S01 SEC5  (dialogue)  [72 messages]
+[0] Father...
+[1] My prince! I see the{8}shadow of a woman{8}ahead of us!
+[2] What?! Oh, it looks{8}like she's a cleric.
+[3] !?
+[4] Don't be frightened.{8}We're just{8}travelers.
+[5] I'm sorry, you just{8}scared me a little.
+[6] You have good reason{8}to be cautious. It's{8}widely known that{8}this area is{6}{7}infested with{8}bandits.
+[7] My name is Chris,{8}I'm traveling on a{8}pilgrimage. I was{8}going to Salrath,{6}{7}but...
+[8] Is that so? My name{8}is Ledin.{6}{7}Please allow us to{8}escort you there.
+[9] Oh no. We couldn't{8}possibly burden{8}you...
+[10] It's no problem,{8}Sister Chris. We{8}were on our way to{8}Salrath as well.
+[11] My prince, this{8}field is not as{8}empty as it was a{8}moment ago...
+[12] Thieves!
+[13] Chris, the city is{8}only a little{8}further!{6}{7}Run for it as fast{8}as you can!
+[14] Okay!
+[15] Damn!{6}{7}The thieves are{8}attacking from the{8}rear as well!
+[16] All right! Let's go!
+[17] KILL THEM ALL,{8}SHIKA!
+[18] JUST GIRL, LET{8}OTHERS ESCAPE!
+[19] SHIKA!{6}{7}I WANT MURDER THEM{8}ALLLLLLLL! HE HE HE{8}HE HE!
+[20] Duke Hawking, a{8}group of pilgrims is{8}being attacked just{8}outside the city!
+[21] What? This is grave{8}news indeed. We must{8}not delay! We must{8}aid the pilgrims at{6}{7}once!
+[22] Sir!{6}{7}Everyone, stay on my{8}lead! Move out!
+[23] Yeah!
+[24] The city's finally{8}in sight!{6}{7}Don't stop running,{8}Chris!
+[25] O-Okay!
+[26] Take this!
+[27] I couldn't even{8}defend myself...
+[28] You need to stay{8}with her if you're{8}going to protect{8}Chris!
+[29] I understand.
+[30] Here's ten years{8}worth of swordplay{8}coming at you!
+[31] I lost...to{8}bandits... Perhaps{8}the years are{8}catching up to me...
+[32] Aaah!{6}{7}Sir {2}!
+[33] Chris!
+[34] Aaah! S-Sir {2}!!
+[35] I wasn't... strong{8}enough. It's all my{8}fault...
+[36] Hasten, Thorn! We{8}must reach them{8}before it is too{8}late!
+[37] Yes sir!
+[38] We'll clear the{8}field of these{8}rogues!{6}{7}Hold the line---they{8}must not breach our{8}city gates!
+[39] It's no use... We{8}must temporarily{8}withdraw.
+[40] I'll make you regret{8}coming here!
+[41] Dammit! I'm leaving{8}the rest to you!
+[42] KILL! KILL! WE{8}SACRIFICE THEM TO{8}GODS!{6}{7}SHIKA SHIKA!
+[43] GODS, I ASK FOR YOUR{8}POWER! SHIKA!
+[44] SHIKA! SHIKA!{8}MURDER!
+[45] GODS, I ASK FOR YOUR{8}POWER! SHIKA!
+[46] KILL! MURDER! WE{8}SACRIFICE THEM TO{8}GODS!{6}{7}SHIKA!
+[47] SH... SHH... SHHH...{8}SHIKA!
+[48] SHIKA! SHIKA! KILL!
+[49] SH... SHH... SHHH...{8}GUH!
+[50] KILL! KILL! WE{8}SACRIFICE THEM TO{8}GODS!{6}{7}SHIKA!
+[51] GODS, I ASK FOR YOUR{8}STRENGTH! SHIKA!
+[52] DOH MOTOV STRONG! I{8}KILL YOU!
+[53] THESE ONES TOUGH! WE{8}KILL WHEN NEXT MEET!
+[54] Chris, are you all{8}right?
+[55] Yes, thank you, I'm{8}Okay.
+[56] Ummm... I know it's{8}not much, but thank{8}you for helping me.{6}{7}Please take this.
+[57] Obtained a Large{8}Shield!
+[58] Prince?!{6}{7}If it isn't Prince{8}{2}!
+[59] Prince?!{6}{7}If it isn't Prince{8}{2}!
+[60] Prince?
+[61] Duke Hawking!
+[62] It has been quite{8}some time, Prince{8}Ledin.{6}{7}Tell me, what brings{8}you to Salrath in{8}such haste?
+[63] It has been quite{8}some time, Prince{8}Ledin.{6}{7}Tell me, what brings{8}you to Salrath in{8}such haste?
+[64] Well to tell the{8}truth, Baldea was{8}attacked by the{8}Dalsis empire.
+[65] What?! Then... what{8}of King Illzach? Is{8}my old friend safe?
+[66] What?! Then... what{8}of King Illzach? Is{8}my old friend safe?
+[67] I don't know...{6}{7}When last I saw him{8}he was engaged in{8}battle.{6}{7}I was sent to rally{8}reinforcements and{8}return as soon as{8}possible.
+[68] I understand. Say no{8}more. I shall muster{8}my forces at once!{6}{7}But for tonight,{8}Prince, I insist you{8}rest here.
+[69] I understand. Say no{8}more. I shall muster{8}my forces at once!{6}{7}But for tonight,{8}Prince, I insist you{8}rest here.
+[70] Thank you, Duke{8}Hawking. I{8}appreciate your{8}help.
+[71] 
+
+@@ S01 SEC6  (misc)  [11 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] {5}- Death of {2}
+[3] - Chris escapes to{6}{7}upper-
+[4] {5}{5} left of the map.
+[5] {5}- Defeat of all{6}{7}enemies
+[6] {5}- Death of Chris
+[7] 
+[8] 
+[9] 
+[10] 
+
+@@ S01 SEC7  (summary)  [3 messages]
+[0] Scenario-02 "To{8}Salrath"{6}{7}The young prince,{8}Ledin, and Volkoff{8}escaped from the{8}castle under, guided{8}by Narm's troops.{6}{7}While on the road to{8}Salrath, Ledin met a{8}young priestess-in{8}-training named Chris.{8}He decided to protect{8}her on her journey{6}{7}there. However, a band{8}of thieves had set{8}their sights on the{8}small group...{6}{7}Winning Conditions -{8}Chris escapes to the{8}gates in the{8}upper-left of the map{8}- Defeat of all{8}enemies Losing{6}{7}Conditions - Death of{8}Ledin - Death of Chris{6}{7}
+[1] 
+[2] 
+
+@@ S02 SEC5  (dialogue)  [90 messages]
+[0] Lord {2}! It's{8}terrible!
+[1] Chris, what's wrong,{8}why are you up so{8}late?
+[2] The thieves have{8}invaded the city!{6}{7}They're fighting the{8}citizens right now!
+[3] Damn! They attacked{8}this early?!{6}{7}Chris! Evacuate as{8}many people as you{8}can into the old{8}church!
+[4] O... Okay.
+[5] Damn... Its must be{8}those bandits from{8}earlier.
+[6] SHIKA!{6}{7}EVERYONE MAKE{8}SUFFER! EVERYONE{8}MAKE KILL!
+[7] That bizarre man{8}must be their{8}leader!{6}{7}If we can take him{8}out then It's likely{8}that the rest will{8}back off for now!
+[8] GRAAAAAAH!{6}{7}YOU THINK CAN BEAT{8}ME?!
+[9] HE HE HE HE HE!{6}{7}STRIKE BOTH SIDES!{8}GO FOR GOLD! TAKE{8}ALL!{6}{7}SHIKA!
+[10] No!{6}{7}They're over there{8}too!
+[11] Your Highness, leave{8}this sector to me.{8}Please, see to the{8}safety of the other{6}{7}citizens.
+[12] Thank you, Duke{8}Hawking.
+[13] Found a Rune Stone!
+[14] You won't make it{8}past me!{6}{7}I'll drive every{8}last one of you out{8}of the city!
+[15] My power just wasn't{8}enough...
+[16] Amateurs!{6}{7}If you can't see the{8}difference in our{8}power, you have no{8}place on the{6}{7}battlefield!
+[17] Ungh... my chronic{8}disease seems to be{8}acting up again...
+[18] You lot just don't{8}know when to quit!
+[19] Damn! They got me!
+[20] Fall Back!{6}{7}Leave the rest to{8}me!
+[21] Forgive me, my lord.{8}I'm counting on you!
+[22] Everybody listen!!{8}Get into the church{8}as fast as possible!
+[23] Eyaa!
+[24] Chris!!{6}{7}... Damn!{6}{7}The thieves have{8}gotten that far into{8}the city...?
+[25] Kyaa!!
+[26] Chris! It's{8}dangerous here!{8}Please stay back!
+[27] Eek! Oh noo! Help{8}meeee!
+[28] HEE HEE HEE! A{8}WOMAN! A WOMAN!{6}{7}KILL! KILL!{8}SACRIFICE YOU TO{8}GODS! SHIKA!
+[29] Eeeeeeek!{6}{7}Someone, please help{8}me!
+[30] Eeeek!
+[31] SHIKA! SHIKA! WE{8}SACRIFICE YOU!
+[32] Help! Please! Help{8}me!{6}{7}Those masked freaks{8}are coming after{8}me!!
+[33] HEE HEE HEE! A{8}WOMAN! A WOMAN!{6}{7}KILL! KILL!{8}SACRIFICE YOU TO{8}GODS! SHIKA!
+[34] Eeek! Someone, save{8}me!{6}{7}Those weird men are{8}attacking me!
+[35] Eeeek!
+[36] SHIKA! SHIKA! WE{8}SACRIFICE YOU!
+[37] It seems my power{8}just wasn't{8}enough....
+[38] For them to have{8}pushed into city...{8}I was grievously{8}careless...
+[39] I will not permit{8}savages to disturb{8}the peace of my{8}city!
+[40] Ungh!
+[41] Duke Hawking! Are{8}you all right?!
+[42] Forgive me... I must{8}leave the rest to{8}you, Prince.
+[43] UWAAAGH!
+[44] G-GODS! I COME SEE{8}YOU NOW! SH... SH...{8}SHIKA!
+[45] YOU NOT SEE GODS{8}ALONE!
+[46] SHIKA!
+[47] SHIKA! SHIKA! SHIKA!{8}GRAAAAAA... SHIKA!{8}SHIKA! GRAAAAAA...{8}SHIKA! SHIKA!{6}{7}GRAAAAAA... SHIKA!{8}SHIKA! GRAAAAAA...{8}SHIKA! SHIKA!{8}GRAAAAAA... SHIKA!{6}{7}SHIKA! GRAAAAAA... I{8}NO CAN LOSE! END IS{8}HERE FOR ME! I NO{8}CAN DO MORE!{6}{7}BWAAAAGH! Finally,{8}we've manged to{8}drive them out...
+[48] GRAAAAAA...
+[49] SHIKA! SHIKA!
+[50] GRAAAAAA...
+[51] SHIKA! SHIKA!
+[52] GRAAAAAA...
+[53] SHIKA! SHIKA!
+[54] GRAAAAAA...
+[55] SHIKA! SHIKA!
+[56] GRAAAAAA...
+[57] SHIKA! SHIKA!
+[58] GRAAAAAA...
+[59] I NO CAN LOSE!
+[60] END IS HERE FOR ME!{6}{7}I NO CAN DO MORE!{8}BWAAAAGH!
+[61] Finally, we were{8}able to drive them{8}out...
+[62] Thank you for saving{8}me.{6}{7}Please accept this{8}Necklace, I'm sure{8}some day it will be{8}useful.
+[63] Thanks.
+[64] Obtained a Necklace!
+[65] Lord {2}!{6}{7}Lord {2}, there{8}is someone here who{8}wishes to speak to{8}you!
+[66] Your... Highness...
+[67] Narm?!{6}{7}Do you have news{8}from Baldea?
+[68] The castle... Oh{8}gods... the{8}castle... ... has{8}fallen...
+[69] WHAT?!{6}{7}My father?! What's{8}happened to my{8}father?!
+[70] King Illzach allowed{8}me to escape... He{8}stayed at the castle{8}alone... to fight to{6}{7}the end...
+[71] Father...{6}{7}Duke Hawking, I must{8}leave at once!
+[72] Very well.{6}{7}I shall join you as{8}soon as my forces{8}are mustered. Do{8}nothing reckless{6}{7}until I arrive.
+[73] Thank you, I truly{8}appreciate it.
+[74] I'll come with you!
+[75] But what about your{8}injuries?
+[76] I've already{8}retreated once. I{8}won't do it again.
+[77] I understand, but{8}don't push yourself.
+[78] It looks like you'll{8}be leaving then,{8}Lord {2}...
+[79] Chris...
+[80] I will pray for the{8}goddess to watch{8}over you...
+[81] King Illzach asked{8}that I give this{8}sword to you, my{8}prince...
+[82] Obtained a Great{8}Sword!
+[83] Father...
+[84] I have no excuses,{8}my prince. I... I'm{8}so sorry...
+[85] No, Narm, it's not{8}your fault.{6}{7}Don't be distressed.
+[86] Attention all{8}troops!{6}{7}We will now begin{8}our march on Baldea!
+[87] Yes sir!
+[88] If we want to catch{8}the Imperial army{8}off guard, we should{8}cut through the{6}{7}Forest of Death.
+[89] 
+
+@@ S02 SEC6  (misc)  [10 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] {5}- Death of Ledin
+[3] {5}- Defeat of all{6}{7}enemies
+[4] 
+[5] 
+[6] {5}- Death of{6}{7}villagers
+[7] 
+[8] 
+[9] 
+
+@@ S02 SEC7  (summary)  [3 messages]
+[0] Scenario-03 "Ambush!"{6}{7}In Salrath, Hawking{8}was briefed on what{8}had occurred in Baldea{8}as he and Ledin rested{8}in the inn. But the{8}night's tranquility{6}{7}was disrupted as the{8}thieves began an{8}ambush.{6}{7}Chris awoke Ledin as{8}the attack began.{8}Rousing his old sword{8}master, the two set{8}out to defend the{8}town.{6}{7}Winning Conditions -{8}Defeat of all enemies{8}Losing Conditions -{8}Death of Ledin - Death{8}of villagers{6}{7}
+[1] 
+[2] 
+
+@@ S03 SEC5  (dialogue)  [64 messages]
+[0] So this is the{8}Forest of Death...{8}It's denser than I{8}imagined.
+[1] Prince, this forest{8}is dangerous. We{8}need to cross it as{8}soon as possible.
+[2] I guess so.{6}{7}But have you{8}noticed? Something{8}seems odd...{6}{7}Like we're being{8}watched.
+[3] We're in trouble!{6}{7}We've been{8}surrounded by{8}monsters!
+[4] What?! Since when do{8}monsters move in{8}organized{8}formations?!
+[5] They're coming!{6}{7}Look out!
+[6] Physical attacks{8}won't work! They{8}don't hurt these{8}creatures!
+[7] Don't let your{8}troops spread out!{8}Stay close together!
+[8] These things are{8}weak against fire!{6}{7}Men, give 'em a{8}proper roast! Burn{8}'em out! Lord Ledin!{6}{7}We're here to help{8}you!
+[9] Lord {2}!{6}{7}We're here to help{8}you!
+[10] Why did you follow{8}us here?!
+[11] The monsters are{8}trying to escape!
+[12] We're saved. But why{8}did the monsters...
+[13] Lord {2}.{6}{7}It's safe now!
+[14] Thank you, if it{8}weren't for your{8}help, I dare not{8}think what could{6}{7}have become of us.
+[15] I talked with Thorn{8}about following you.{6}{7}Hawking was worried{8}about you crossing{8}the forest alone, so{8}he asked us to help{6}{7}you.
+[16] I am again in his{8}debt.
+[17] Lord {2}.{6}{7}In thanks for{8}protecting them from{8}the thieves, the{8}people of Salrath{6}{7}wanted you to have{8}this Cross.
+[18] Um... {2}...{6}{7}I really want to be{8}able to fight{8}alongside you in{8}this battle.
+[19] You can't, Chris,{8}it's too dangerous!
+[20] Please!{6}{7}I... ummm... please.{6}{7}I promise I won't{8}get in your way...
+[21] ... I see...{6}{7}... all right then,{8}Chris.{6}{7}From now on, I'll be{8}glad to have you{8}with us.
+[22] Thank you!
+[23] Obtained a Devil{8}Axe!
+[24] Obtained a Chain{8}Mail!
+[25] What's going on?!{6}{7}Ordinary monsters{8}shouldn't have been{8}able to plan an{8}ambush like this...!
+[26] After making it so{8}close to Baldea, can{8}I really be finished{8}in such a place...
+[27] Nrgh...
+[28] I'm severely{8}injured...{6}{7}Prince, I must{8}retreat for now.
+[29] I'm not dying in{8}this creepy forest!
+[30] I can't go on. The{8}rest is up to you!
+[31] Let's roast these{8}monsters!
+[32] Yeah!
+[33] GRAAAH!{6}{7}You annoying pests!
+[34] We found their{8}weakness, but we{8}still couldn't do{8}anything?
+[35] Lord {2}!{6}{7}Please leave the{8}Gels to us!
+[36] I'm sorry Chris...{6}{7}Everyone,{8}reinforcements are{8}here! Hold strong!
+[37] Eww! This is so{8}disgusting! They're{8}all slimy!{6}{7}And they're coming{8}this way!!!
+[38] Eeeeeew! They're so{8}sticky!{6}{7}This feels gross!
+[39] Chris, that's{8}enough!{6}{7}Leave the rest to{8}me!
+[40] Okay!
+[41] BSHOOOOO!
+[42] BSHOOOOO!
+[43] BSHOOOOO!
+[44] BSHOOOOO!
+[45] BSHOOOOO!
+[46] That's the last of{8}those monsters!{6}{7}Let's push on to{8}Baldea Castle as{8}quickly as possible!
+[47] All the monsters are{8}beaten!{6}{7}Let's head on to{8}Baldea castle as{8}fast as possible!
+[48] All right!{6}{7}Let's press on and{8}Digos's forces and{8}retake the castle!{6}{7}But this was a hard{8}fight.{6}{7}You two came in the{8}nick of time.
+[49] I only did as{8}ordered.{6}{7}Lord Hawking was{8}worried about you{8}crossing the forest{8}alone.{6}{7}By his command, I've{8}come to join your{8}forces!
+[50] Prince!
+[51] Lord {2}!{6}{7}You're not injured,{8}are you?
+[52] Lord Hawking was{8}worried about you{8}crossing the forest{8}alone.{6}{7}By his command, I've{8}come to join your{8}forces!
+[53] I am again in his{8}debt.
+[54] Lord {2}.{6}{7}In thanks for{8}protecting them from{8}the thieves, the{8}people of Salrath{6}{7}wanted you to have{8}this cross.
+[55] Obtained a Cross!
+[56] Um... {2}...{6}{7}I really want to be{8}able to fight{8}alongside you in{8}this battle.
+[57] You can't, Chris,{8}it's too dangerous!
+[58] Please!{6}{7}I... ummm... please.{6}{7}I promise I won't{8}get in your way...
+[59] ... I see...{6}{7}... all right then,{8}Chris.{6}{7}From now on, I'll be{8}glad to have you{8}with us.
+[60] Thank you!
+[61] 
+[62] 
+[63] 
+
+@@ S03 SEC6  (misc)  [11 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] {5}- Death of Ledin
+[3] {5}- Ledin survives{6}{7}for 16 turns
+[4] {5}
+[5] {5}- Defeat of all{6}{7}enemies
+[6] 
+[7] 
+[8] 
+[9] 
+[10] 
+
+@@ S03 SEC7  (summary)  [2 messages]
+[0] Scenario-04 "The{8}Forest of Death"{6}{7}After driving out the{8}bandits, Narm arrived{8}bearing news of{8}Baldea's fall. To{8}return to Baldea{8}castle, Ledin decided{6}{7}to cross the Forest of{8}Death, inhabited by{8}Gels and Ghosts.{6}{7}Winning Conditions -{8}Ledin survives for 16{8}turns - Defeat of all{8}enemies Losing{8}Conditions - Death of{8}Ledin{6}{7}
+[1] 
+
+@@ S04 SEC5  (dialogue)  [62 messages]
+[0] The enemy is{8}approaching!
+[1] Excellent. All{8}troops, assume{8}formation!
+[2] Yes sir!
+[3] Ha ha ha.{6}{7}We'll scatter the{8}last of Baldea's{8}forces!
+[4] If we make it past{8}here, Baldea castle{8}should be within{8}sight.
+[5] Looks like the{8}Empire was expecting{8}us. They're ready{8}and waiting...
+[6] That may be, but we{8}can't turn back now!{6}{7}Everyone, be careful{8}not to get killed!
+[7] Yeah!
+[8] Laias, take the{8}right wing.
+[9] Laetitia, take the{8}left and circle{8}around behind them.
+[10] Yes sir!
+[11] Yes, Captain!
+[12] I'll leave the rest{8}of the deployment to{8}your command.{6}{7}I'll adjust{8}depending on how{8}they react.
+[13] Aim for the enemy's{8}commander! If we{8}defeat him, their{8}troops will scatter!
+[14] Got it!
+[15] Impossible... these{8}guys are really{8}tough...
+[16] The remnants of{8}Baldea are quite{8}entertaining. Now,{8}this is how battle{6}{7}should to be.
+[17] Everyone, be{8}careful!
+[18] We have to make it{8}past here!
+[19] We have to take back{8}Baldea castle...
+[20] Even if it costs me{8}my life, I'll make{8}sure Prince {2}{8}returns to Baldea{6}{7}castle!
+[21] Let's see what you{8}can do with a sword!
+[22] So that's the power{8}of the Dalsis{8}Empire...
+[23] Lord {2}, I hope{8}I can be of some{8}use.
+[24] Lord {2}, I'm{8}sorry for being such{8}trouble.
+[25] Damn! This isn't{8}good!
+[26] This wasn't how we{8}planned it...
+[27] Let's go!
+[28] Kuh! I've reached my{8}limit...
+[29] Sigh... So be it,{8}their destiny ends{8}with me.
+[30] They're more{8}organized than{8}anticipated. Don't{8}let your guard down!
+[31] I am the Black{8}Knight, Lance{8}Kalxath!{6}{7}You worms aren't fit{8}to be my enemies!
+[32] You, who are you?!
+[33] I'm {2}. The{8}prince of Baldea!
+[34] I will remember{8}this, Ledin! This{8}battle is not yet{8}over!{6}{7}We shall meet again.{8}Farewell!
+[35] Wait!
+[36] My prince!{6}{7}Look out!
+[37] Ungh!
+[38] Volkoff!
+[39] A poison arrow?!{6}{7}It's an ambush! The{8}enemy must still be{8}here! Hurry, root{8}them out!
+[40] Volkoff, are you all{8}right?{6}{7}Hang in there!
+[41] My prince... I don't{8}think I'll be able{8}to follow you any{8}more...
+[42] V-Volkoff...what are{8}you saying?!
+[43] Prince... I dreamed{8}of seeing you take{8}your father's{8}place...{6}{7}One day... please{8}take your throne...{8}and become king...
+[44] Volkoff!!{6}{7}Open your eyes!{8}Volkoff!!
+[45] Laias! That's too{8}much, don't be a{8}fool!
+[46] I understand,{8}commander!
+[47] Uwaaaaaaa!
+[48] Continuing would be{8}foolish!{6}{7}Back off, Laias!{8}I'll take over from{8}here!
+[49] Ye, yes sir!
+[50] You think you can{8}defeat us?!
+[51] Aaaaah!
+[52] Laetitia!{6}{7}Don't be a fool,{8}retreat!
+[53] But I can go on!
+[54] You only get one{8}life. There will be{8}other battles.{6}{7}I order you to{8}retreat!
+[55] Captain Lance...
+[56] Don't drag this out{8}like a grudge, this{8}is just fate.{6}{7}Do you want to die!
+[57] What excellent{8}swordsmanship...{6}{7}Gwahhh....
+[58] We won't be{8}defeated!
+[59] Glory to the Dalsis{8}Empire forever!
+[60] 
+[61] 
+
+@@ S04 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] {5}- Death of Ledin
+[3] {5}- Defeat of the
+[4] {5} Black Knight,{6}{7}Lance
+[5] 
+[6] 
+[7] 
+[8] 
+
+@@ S04 SEC7  (summary)  [2 messages]
+[0] Scenario-05 "The{8}Imperial Guards"{6}{7}Chris and Thorn came{8}from Salrath to help{8}Ledin cross the Forest{8}of Death. But a{8}detachment of the{8}imperial knights were{6}{7}waiting for them just{8}beyond the forest.{6}{7}The captain of the{8}Dalsis Imperial{8}Guards, Lance Kalxath,{8}the Black Knight, had{8}been expecting them.{8}The battle of two{6}{7}fated rivals has{8}begun.{6}{7}Winning Conditions -{8}Defeat of the Black{8}Knight, Lance Losing{8}Conditions - Death of{8}Ledin{6}{7}
+[1] 
+
+@@ S05 SEC5  (dialogue)  [56 messages]
+[0] So this is Baldea{8}Castle!
+[1] Volkoff, I wish you{8}could have seen it{8}once more...
+[2] Your Highness...
+[3] All right!{6}{7}Let's go, I won't{8}quit now!
+[4] The enemy is on the{8}move!
+[5] So, they've returned{8}to die. As if a few{8}pests could defeat{8}me.{6}{7}What fools...{8}counterattack and{8}Cut them down where{8}they stand!
+[6] Your will shall be{8}carried out!
+[7] Father, Volkoff...{6}{7}Please watch over us{8}in this battle.
+[8] I'll take back this{8}castle!
+[9] The castle where I{8}once lived has been{8}reduced to a{8}graveyard... Destiny{6}{7}is a cruel thing.
+[10] I'll avenge the King{8}and Volkoff!
+[11] This is it! I won't{8}let you have your{8}way!
+[12] Uwah!!{6}{7}Th-This is the{8}end...
+[13] Lady Narm, that's{8}enough!{6}{7}Please retreat and{8}leave the rest to{8}me!
+[14] I didn't come this{8}far just to run{8}away!
+[15] Damn!{6}{7}These guys are{8}REALLY good!
+[16] Retreat! Leave the{8}rest to me!
+[17] This is Lord{8}{2}'s castle...{6}{7}You can't stop us{8}from taking it!
+[18] Take this!
+[19] Eeeek!
+[20] That's enough,{8}Chris! You need to{8}retreat!{6}{7}Back off right now!
+[21] Gwaaa!
+[22] That's far enough!{6}{7}As if soldiers of{8}your caliber could{8}ever hope to best{8}the great General{6}{7}Xeld!{6}{7}Hah hah hah hah{8}haah!
+[23] To think... I'd be{8}beaten by whelps{8}like you...{6}{7}Most impressive...{8}gwaa! L-Long live{8}the Dalsis Empire!
+[24] Search the castle!{6}{7}We have to free{8}everyone who was{8}held captive!
+[25] Shiver me timbers!{8}If it isn't Ledin!
+[26] Taylor! You're safe!
+[27] Arrr... I've gone{8}and tarnished the{8}good name of{8}Baldea... I...{6}{7}Sorry I be...
+[28] No, don't worry{8}about it.
+[29] Lord {2}.
+[30] Jessica!{6}{7}I'm glad you're{8}okay!
+[31] I fear I must{8}deliver some{8}terrible news!{6}{7}Langrisser was taken{8}by Kaiser Digos!{6}{7}That sword was used{8}to seal away an{8}ancient evil.{6}{7}It grants its{8}wielder unlimited{8}power, so it was{8}hidden away.
+[32] This is bad...{6}{7}Now that they have{8}Langrisser, it's{8}only a matter of{8}time until...
+[33] Correct. The revival{8}of evil is now{8}inevitable.
+[34] Aye, then let's{8}shove off!{6}{7}We best be takin'{8}Langrisser back and{8}keepin' that cursed{8}evil locked away...{6}{7}or it's bad waters{8}ahead for us.
+[35] Does Digos know{8}about this?
+[36] I don't think so,{8}but possibly.{6}{7}Only the late king{8}and I, his Court{8}Magician, should{8}have known about{6}{7}this.
+[37] Arrr... this be the{8}sort of thing that{8}puts a chill in the{8}bones.{6}{7}That "evil" power{8}may be settin' its{8}sights on Langrisser{8}as well. to blazes{6}{7}before using{8}Langrisser So then,{8}the next question is{8}how to get it back?
+[38] So then, the next{8}question is how to{8}get it back?
+[39] We must depart for{8}Dalsis immediately.
+[40] Father, watch over{8}us.{6}{7}We'll protect the{8}peace of this world{8}for sure.
+[41] We've got trouble!{6}{7}Dalsis troops have{8}lain siege to Anzel{8}Fortress!
+[42] What?!{6}{7}We have to head for{8}Anzel Fortress at{8}once!
+[43] Remnants of Baldea,{8}prepare yourselves!
+[44] I won't let you lay{8}one finger on{8}General Xeld!
+[45] I won't forget this!{6}{7}This injury can't{8}keep me out of{8}battle for long!
+[46] I won't surrender my{8}life here!
+[47] I have no regrets...
+[48] Die!
+[49] Uwaaa!
+[50] General Xeld!!
+[51] Uwaaa!
+[52] Charge!
+[53] General Xeld!!
+[54] There's no way I'll{8}lose!
+[55] General Xeld!!
+
+@@ S05 SEC6  (misc)  [8 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of Zeld,{6}{7}the
+[4] occupation army{6}{7}commander
+[5] 
+[6] 
+[7] 
+
+@@ S05 SEC7  (summary)  [3 messages]
+[0] Scenario-06 "Battle at{8}Baldea Castle"{6}{7}Though they defeated{8}Lance and the imperial{8}guards, Volkoff was{8}killed by a poison{8}arrow. After{8}recovering from the{6}{7}sadness of his death,{8}the company finally{8}arrived at Baldea{8}Castle.{6}{7}However, the great{8}general of the Dalsis{8}Empire, Xeld, had{8}already positioned his{8}forces around the{8}perimeter to meet{6}{7}them.{6}{7}Winning Conditions -{8}Defeat of Xeld, the{8}occupation army{8}commander. Losing{8}Conditions - Death of{8}Ledin{6}{7}
+[1] 
+[2] 
+
+@@ S06 SEC5  (dialogue)  [72 messages]
+[0] Eh? You STILL aren't{8}dead?!{6}{7}Everyone, form up{8}for a stronger{8}attack! Let's crush{8}that bastard!
+[1] Yes sir!
+[2] Looks like these{8}guys are getting{8}serious...
+[3] It's no good! We're{8}badly outnumbered!{6}{7}If we continue like{8}this, we'll be wiped{8}out!
+[4] Quit your whining!{8}We may be{8}outnumbered, but{8}we're not yet{6}{7}outmatched!{6}{7}The prince will come{8}to help us for sure!{8}Just do your best{8}until then!
+[5] Who is defending{8}Anzel Fortress?
+[6] It appears to be Sir{8}Albert and his{8}troops.
+[7] Sink me! I can{8}scarce believe that{8}landlubber's held{8}out this long.
+[8] All right! Let's{8}drive these guys{8}out!
+[9] I wonder how much{8}longer Albert can{8}hold that line?
+[10] Hurry up!{6}{7}We need to help{8}Albert as soon as{8}possible!
+[11] {2}!{6}{7}I grow weary of your{8}meddling!
+[12] Lance? Damn, not{8}again.
+[13] That's right! You{8}made a fool of me{8}before- and now I'll{8}repay the favor!{6}{7}This ends today!{8}Let's go!
+[14] It's the prince!{6}{7}The prince himself{8}came to help!{8}Everyone! We just{8}need to hold out a{6}{7}little longer!
+[15] Wait for me, Albert!{6}{7}I'll be there to{8}help you soon!
+[16] Wait for me, Albert!{6}{7}I'm coming to help{8}you right now!
+[17] Out of my way!
+[18] Sorry, Albert... It{8}seems I've fallen{8}early...
+[19] I'm not going to let{8}you have your way{8}any longer!
+[20] Aaaah!
+[21] Lady Narm, back off!
+[22] If you want to live,{8}be good and get out{8}of my way!
+[23] Damn! My arm's{8}busted!{6}{7}I'm leaving it to{8}you!
+[24] Albert is in danger,{8}we have to hurry!
+[25] This isn't good!
+[26] Eeeeek!
+[27] Avast! On the seas,{8}all scallywags{8}feared the name of{8}Captain Taylor!{6}{7}Want to know why?{8}Because dead men{8}tell no tales,{8}savvy?
+[28] Blast! These{8}scallywags be havin'{8}more fight in 'em{8}than expected!
+[29] Hold it right there!
+[30] Aaaah!
+[31] You must not falter!{6}{7}Don't fall back even{8}one step! We have to{8}hold out till the{8}prince arrives!
+[32] Lord Albert!{6}{7}The line is{8}breaking! We can't{8}hold out any more!
+[33] Damn, I'm helpless.{6}{7}If I'm going down,{8}I'm taking you with{8}me!
+[34] Not yet! I won't be{8}defeated yet!
+[35] Guhh!{6}{7}Not here!
+[36] Lord {2}!{6}{7}Anzel Fortress has{8}fallen...
+[37] Al.. Albert...
+[38] Yaaaaaa! How can you{8}waste time with such{8}a mangy fortress{8}like this?{6}{7}I'll show you idiots{8}how it's done!
+[39] Shit! I won't be{8}defeated!
+[40] N-No way!{6}{7}Guwaaa!
+[41] Damn! Our attack{8}failed.{6}{7}Let's withdraw for{8}now!
+[42] Albert!{6}{7}Albert, are you{8}here?!
+[43] I'm here, prince.
+[44] Are you all right?{6}{7}I apologize for my{8}tardiness.
+[45] They barely managed{8}to scratch me.
+[46] According to the{8}messenger from{8}reconnaissance, it{8}seems the enemy has{6}{7}begun to retreat.
+[47] According to the{8}messenger from{8}reconnaissance, it{8}seems the enemy has{6}{7}begun to retreat.
+[48] Handsomley now, men!{6}{7}If we be havin' a{8}chance in this war,{8}we'll have to block{8}their retreat!{6}{7}We'll chase them{8}down!
+[49] Handsomley now, men!{6}{7}If we be havin' a{8}chance in this war,{8}we'll have to block{8}their retreat!{6}{7}We'll chase them{8}down!
+[50] Okay, let's head{8}after them!
+[51] Avast! Come out for{8}a swim, you scurvy{8}dogs!{6}{7}I can't very well{8}keelhaul ya on land!
+[52] Come on, prepare{8}yourself!
+[53] Guhuu!
+[54] Taste the power of{8}our cavalry!
+[55] Die!
+[56] H-How regrettable...
+[57] You think you{8}assholes have what{8}it takes to beat{8}me?!{6}{7}I have news for you,{8}you don't!
+[58] This... this is{8}fate...
+[59] Impudent fools!
+[60] Gwaaaah!
+[61] Go!
+[62] Glory to the Dalsis{8}Empire forever!{6}{7}It's my time to{8}visit Davey Jones's{8}Locker...
+[63] I hope you're{8}prepared...
+[64] Damn!{6}{7}I'll be back to{8}defeat you later!
+[65] You're not getting{8}away from me!
+[66] Dammit!
+[67] Just retreat!{6}{7}If you continue this{8}foolishness, you'll{8}die!
+[68] O-Okay...
+[69] 
+[70] 
+[71] 
+
+@@ S06 SEC6  (misc)  [8 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of{6}{7}Bernoulli
+[4] 
+[5] 
+[6] - Death of Albert
+[7] 
+
+@@ S06 SEC7  (summary)  [3 messages]
+[0] Scenario-07 "Hero of{8}the Fortress"{6}{7}Baldea castle was{8}finally reclaimed.{8}Though Jessica and{8}Taylor, who had been{8}imprisoned, were{8}freed, Langrisser had{6}{7}been taken.{6}{7}There was little time{8}to celebrate though,{8}as a soldier arrived{8}bearing news that{8}Anzel Fortress had{8}fallen under Dalsis{6}{7}attack.{6}{7}Winning Conditions -{8}Defeat of Bernoulli{8}Losing Conditions -{8}Death of Ledin - Death{8}of Albert{6}{7}
+[1] 
+[2] 
+
+@@ S07 SEC5  (dialogue)  [67 messages]
+[0] Lord {2}! The{8}enemy is trapped!
+[1] They'll be difficult{8}to catch if they try{8}to escape into the{8}deep forest.{6}{7}We have to hurry{8}after them!
+[2] Right.{6}{7}Cut off the enemy{8}commander! Surround{8}them, then subdue{8}them!{6}{7}Everyone, let's move{8}out!
+[3] That damn Bernoulli!{8}He couldn't take{8}even one lously{8}fort.{6}{7}Thanks to him, we've{8}gotta retreat{8}without getting some{8}action. Terrible{6}{7}news!{6}{7}The enemy forces{8}following us are{8}closing in!
+[4] Shit, we're in{8}trouble!{6}{7}A party of enemies{8}are pursuing us!
+[5] Damn it!!! If we're{8}caught here we'll be{8}completely wiped{8}out!{6}{7}Third and fourth{8}units, secure the{8}retreat of our main{8}force!
+[6] Yes sir!
+[7] Main forces, ready{8}yourselves for a{8}full retreat on my{8}signal!{6}{7}Once it's clear{8}we're getting out of{8}here!
+[8] The enemy's{8}movements have{8}become frantic.{8}Something is up!
+[9] Bilge! Avast, me{8}hearties, we've been{8}spotted!
+[10] All troops,{8}RETREAT!!!
+[11] The enemy is fleeing{8}into the the forest{8}to the north-west!{8}Don't let them{6}{7}escape!
+[12] Secure our allies'{8}retreat!
+[13] We'll take over from{8}here! Continue your{8}Retreat!
+[14] Thank you.{6}{7}Everyone, we're{8}almost to the{8}forest! We can't{8}give up!
+[15] Enemy reinforcements{8}have arrived!
+[16] Lance?!{6}{7}Don't let it stop{8}us! We must break{8}through!
+[17] Hurry! They're{8}escaping!{6}{7}Cut off their{8}retreat with{8}everything you've{8}got!
+[18] Not a chance! You{8}won't stop us no{8}matter what!
+[19] Just a little{8}further!{6}{7}If we can just cross{8}this river, our{8}escape is assured!{8}Men, make haste!
+[20] Yes sir!
+[21] This is bad!{6}{7}If they cross the{8}river, we may lose{8}their trail for{8}good!
+[22] Wa ha ha ha ha!{6}{7}Pursuing us like{8}this is a waste! Why{8}don't you just give{8}up?
+[23] Somehow we managed{8}to carve out a path{8}for our escape...{6}{7}All right! Withdraw{8}at once!
+[24] {2}! This time,{8}the day is mine! Ha{8}ha!{6}{7}Farewell!
+[25] Curse you, Lance...{6}{7}We were so close...
+[26] Damn! We're letting{8}them get away...
+[27] Obtained the Masayan{8}Sword!
+[28] You're not getting{8}away from us!
+[29] You and the others,{8}your lives will end{8}here!
+[30] Lance, damn you...{6}{7}We were so close...
+[31] I can't pursue them{8}any further...{6}{7}Everyone... I'm{8}sorry...!
+[32] Have you realized{8}yet what a fool you{8}are to resist US?{6}{7}Uwa ha ha ha ha ha{8}haaa!
+[33] Your Highness! I{8}believe in you!
+[34] Guh... Not bad...!
+[35] You've got some{8}nerve, turning your{8}blade on me! You'll{8}regret it!
+[36] Damn! My sword is{8}trashed!{6}{7}Take it from here!
+[37] Aaah!
+[38] Kyaa!
+[39] This corsair will{8}never let ye get{8}away!
+[40] Arr! Well fought!{6}{7}Ye've beaten me,{8}fair and true!
+[41] I won't let you{8}escape!!
+[42] I can't go on any{8}more.{6}{7}I have to retreat,{8}for now...
+[43] These guys have{8}almost made it into{8}the forest!{6}{7}We can't waste any{8}more time! Hit them{8}hard and fast!
+[44] I must hold out...
+[45] ...Guhh!
+[46] Impudent fools!
+[47] Wh-Why?!{6}{7}Guah!
+[48] Damn it! I can't be{8}defeated here!
+[49] Guaah!
+[50] Nuuoooooo!
+[51] Persistent bastards!{6}{7}I'll have my revenge{8}yet!
+[52] The Da....{8}...Dalsis...{8}Empire... FOREVER!
+[53] We've been wiped{8}out...{6}{7}Ledin, mark my{8}words! The day will{8}come when I see you{8}on your knees!{6}{7}Prepare yourself,{8}for when we next{8}meet, I shall see{8}you fall.
+[54] It seems like it's{8}finally over...
+[55] Prince, we've{8}received word from{8}our troops in{8}Baldea!{6}{7}Preparations are{8}complete for the{8}invasion of the{8}Dalsis Empire!
+[56] I see...{6}{7}Digos... you'd best{8}hold onto your{8}head... while it's{8}still attached to{6}{7}your shoulders.{6}{7}The day shall come{8}when your death is{8}realized, this I{8}swear!
+[57] This shall be the{8}last victory you{8}ever see!{6}{7}Let's go, Laias!
+[58] Yes sir, captain!
+[59] Feh! You move too{8}slow!
+[60] Damn!
+[61] Curses!{6}{7}My steed is{8}fallen...!
+[62] I won't be beaten{8}here!
+[63] Unh... my legs...
+[64] Back off, Laias!
+[65] 
+[66] 
+
+@@ S07 SEC6  (misc)  [10 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of Lord{6}{7}Zaldaff
+[4] 
+[5] 
+[6] - Escape of Lord{6}{7}Zaldaff
+[7] 
+[8] 
+[9] 
+
+@@ S07 SEC7  (summary)  [4 messages]
+[0] Scenario-08 "Pursuit"{6}{7}Ledin succeeded at{8}driving Lance from{8}Anzel Fortress and{8}protecting Albert.{8}After the battle,{8}Albert chose to join{6}{7}Ledin in his fight,{8}and thus the entourage{8}grew one man stronger.{6}{7}Commander Zaldaff, of{8}the Dalsis army,{8}retreated to meet up{8}with their other{8}forces. Seeing this as{8}an opportunity, Ledin{6}{7}began a hot pursuit of{8}the enemy.{6}{7}Winning Conditions -{8}Defeat of Lord Zaldaff{8}Losing Conditions -{8}Death of Ledin -{8}Escape of Lord Zaldaff{6}{7}
+[1] 
+[2] 
+[3] 
+
+@@ S08 SEC5  (dialogue)  [77 messages]
+[0] This river looks{8}pretty big. Is there{8}somewhere else we{8}can cross?
+[1] The current is far{8}too swift elsewhere,{8}making a crossing{8}impossible.{6}{7}This appears to be{8}our best spot for{8}crossing the river.
+[2] Ho! The dogs be{8}spread out across{8}the other bank!{6}{7}Blimey! They may{8}have been expectin'{8}us after all...
+[3] It doesn't matter.{6}{7}We're pushing{8}through!
+[4] The enemy is moving!{6}{7}It looks like we'll{8}need to break{8}through them here!
+[5] Finally! Me bones{8}have been achin' to{8}show ye a taste of{8}the cold steel!
+[6] There's no way{8}you'll be able to{8}cross the Warl at{8}this point.
+[7] Heads up! The{8}enemy's forces{8}consist of naval{8}units!
+[8] Engaging them on the{8}water would put us{8}at a severe{8}disadvantage.
+[9] Let's try to lure{8}the monsters onto{8}the land.{6}{7}If we can pull it{8}off, we'll have a{8}tactical advantage!
+[10] True. That seems{8}like it may be a{8}less dangerous.
+[11] Lance?!
+[12] Sigh... Long time no{8}see, {2}.{6}{7}I never thought I'd{8}encounter you while{8}hunting these{8}monsters.
+[13] Damn!{6}{7}What horrible{8}timing!
+[14] Don't let them{8}escape!{6}{7}Just ignore the{8}monsters and keep{8}after those guys!
+[15] Somehow we managed a{8}victory.
+[16] But... what exactly{8}were those monsters?
+[17] But... what exactly{8}were those monsters?
+[18] Aye... they didn't{8}look to be sailin'{8}under the Empire's{8}flag.
+[19] Aye... they didn't{8}look to be sailin'{8}under the Empire's{8}flag.
+[20] Could it have been{8}the power of{8}darkness?!
+[21] Could it have been{8}the power of{8}darkness?!
+[22] Perhaps... I fear{8}that may be.
+[23] Perhaps... I fear{8}that may be.
+[24] Maybe those monsters{8}were after{8}Langrisser...
+[25] Maybe those monsters{8}were after{8}Langrisser...
+[26] If that's the{8}case... then it's{8}all more reason to{8}hurry!
+[27] Don't let up!{6}{7}Keep moving and{8}break through their{8}line!
+[28] Ugh......{6}{7}Is this it......?
+[29] Take this!
+[30] Aaah!
+[31] Hah?!
+[32] Damn!{6}{7}Is this it?!
+[33] Yah! !
+[34] !
+[35] Yo ho! Learn the{8}terror of the dread{8}Captain Taylor!
+[36] Blast!{6}{7}Ye caught me{8}off-guard!
+[37] Witness my blinding{8}magic!
+[38] I will not go down!
+[39] I'll carve us a path{8}through these guys{8}with sheer power if{8}need be!
+[40] Not bad...
+[41] Lance is here to{8}back us up! This is{8}our chance!{8}Counterattack and{6}{7}crush them all!
+[42] Understood!
+[43] Touuu!
+[44] Gyaa!
+[45] OW! P-P-Painful!!!
+[46] Curses! Do ye expect{8}me to go down{8}quietly?{6}{7}Avast, I'll make ya{8}dance with ole' Jack{8}Ketch!
+[47] Playtime's over,{8}mate!
+[48] L- Lady Celia...
+[49] Guess I'm gonna have{8}to show you what{8}real pain is!
+[50] This- This is{8}impossible...{6}{7}Gwaaa!
+[51] Lord Xeld...{6}{7}I, Celia, vow to{8}avenge you!
+[52] This won't be like{8}the last time!
+[53] I can't be defeated!
+[54] Lord Xeld...{6}{7}I'll join you{8}soon...
+[55] GUGIIIII!
+[56] GYOGYOOO!
+[57] GYOGYOOO!
+[58] I'll see to it you{8}get what's coming to{8}you!{6}{7}Prepare yourself!
+[59] Do you really think{8}you can defeat me?!
+[60] {2}!{6}{7}The time to conclude{8}our duel is now!
+[61] That's just what I{8}wanted to hear!
+[62] Keh! Is defeating{8}him really beyond my{8}power...?!
+[63] Somehow we managed a{8}victory.
+[64] But... what the hell{8}were those monsters?
+[65] Aye... they didn't{8}look to be sailin'{8}under the Empire's{8}flag.
+[66] Could it have been{8}the powers of{8}darkness?!
+[67] Perhaps... that may{8}be.
+[68] Maybe those monsters{8}were after{8}Langrisser...
+[69] If that's the{8}case... then it's{8}all more reason to{8}hurry!
+[70] GYAGIIII!
+[71] GISYAAAAA!
+[72] What the---what are{8}those monsters?! Are{8}they with the Dalsis{8}army?!
+[73] What's happening?!
+[74] What!? What the hell{8}are those things{8}doing here?!
+[75] Don't panic!{6}{7}Maintain formation!{8}We'll just take them{8}out along with the{8}Baldean bastards!
+[76] 
+
+@@ S08 SEC6  (misc)  [10 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Ledin reaches the{6}{7}road
+[4] at the top of the{6}{7}map
+[5] - Total defeat of{6}{7}enemies
+[6] 
+[7] 
+[8] 
+[9] 
+
+@@ S08 SEC7  (summary)  [2 messages]
+[0] Scenario-09 "The{8}Warl's Rapids"{6}{7}To thwart Ledin's{8}strike, the enemy took{8}a defensive position{8}on the Warl which{8}utilized its fast{8}currents.{6}{7}Since Langrisser was{8}taken, a mysterious{8}monster has appeared.{8}Ledin fights on{8}undeterred, determined{8}to break through.{6}{7}Winning Conditions -{8}Ledin reaches the top{8}of the map - Total{8}defeat of enemies{8}Losing Conditions -{8}Death of Ledin{6}{7}
+[1] 
+
+@@ S09 SEC5  (dialogue)  [67 messages]
+[0] Their formation be{8}like an iron wall, I{8}say...
+[1] Highness, if this{8}fight drags out too{8}long, enemy{8}reinforcements are{6}{7}bound to arrive.
+[2] Right, treat this{8}like our final{8}strike!{6}{7}Let's finish this{8}now!
+[3] The enemy has{8}resumed their{8}attack!
+[4] Persistent little{8}things aren't they?
+[5] Ho! How many times{8}till you swabs learn{8}you're wasting your{8}time?{6}{7}Prepare yourselves,{8}Baldeans.
+[6] It seems like the{8}enemies are holding{8}out for{8}reinforcements.
+[7] Be cautious when you{8}engage the enemy.
+[8] Wh-What?!
+[9] Lord {2}!{6}{7}Enemy reinforcements{8}are here!
+[10] Don't be distracted!{6}{7}We must act quickly{8}to bring down the{8}castle if we're to{8}succeed!
+[11] Crush them!
+[12] It's reinforcements!{6}{7}Reinforcements are{8}coming!
+[13] Took you long{8}enough. Begin the{8}counterattack now!
+[14] We need to bring{8}down the castle{8}before{8}reinforcements{6}{7}arrive!
+[15] Let's go!
+[16] We were so close to{8}Dalsis Castle...
+[17] You'll never make it{8}through the walls of{8}Castle Valk!{6}{7}What on Earth are{8}you thinking?! HA HA{8}HA HA!
+[18] You'll regret{8}underestimating me{8}just because I'm a{8}woman!
+[19] This is bad!
+[20] Don't get in my way!
+[21] Damn!{6}{7}My shoulder is{8}busted!{6}{7}Take it from here!
+[22] Kyaaa!
+[23] AAAAH!
+[24] Gangway!
+[25] Thunder and{8}lightning!{6}{7}Ye're a fine hand in{8}a fight!
+[26] Never trifle with a{8}sorceress!
+[27] Aah! I can't fight{8}anymore!
+[28] I see you!
+[29] I can't fall here...
+[30] Die!
+[31] Uwaaa!
+[32] I'll turn you into{8}chum!
+[33] Uwaaa!
+[34] Your march ends{8}here!
+[35] Blast!{6}{7}Gufuuh!
+[36] This isn't good, the{8}castle gates are{8}gonna fall!
+[37] Tsk, not bad! But I{8}can't let you past{8}here!
+[38] This will be the{8}last thing you ever{8}see!
+[39] Kindly die already!
+[40] When next we meet, I{8}won't forgive this!
+[41] Blood will be{8}spilled this night!
+[42] You're pretty good{8}to have made it{8}here.{6}{7}However, this will{8}be your end!
+[43] Time me to meet my{8}maker... I'll give{8}your regards to God.
+[44] Hyaaa!{6}{7}Where the hell are{8}those{8}reinforcements!
+[45] I can't turn over{8}this castle!
+[46] Kaiser Digos, my{8}time has come...{6}{7}Gufuu!
+[47] How foolish...
+[48] The remaining{8}soldiers are{8}fleeing.
+[49] Forget about them.{8}They aren't a threat{8}anymore.
+[50] Lord {2}!{6}{7}Somebody wishes to{8}see you.
+[51] It has been quite{8}some time, your{8}highness.
+[52] Duke Hawking!
+[53] I have come to join{8}your cause.{6}{7}Unless an old{8}veteran like me{8}would only be a{8}hindrance.
+[54] Not a chance, your{8}help would be{8}greatly appreciated.
+[55] At last, Dalsis{8}Castle lies right{8}before our eyes.
+[56] Yeah.{6}{7}It's time to prepare{8}for the final stage{8}of our advance!
+[57] Come to think of it,{8}I found something{8}earlier that may{8}interest you.
+[58] It's a magical wand.{6}{7}It may be useful to{8}take it with you.
+[59] Obtained a Wand!
+[60] Your Highness!{6}{7}Our preparations are{8}complete. We're{8}ready to depart at{8}any time!
+[61] Excellent! Onward to{8}Dalsis Castle!
+[62] Those bastards from{8}Baldea... They're{8}getting way too{8}cocky!
+[63] Behold, Lord Distan{8}approaches!{6}{7}Outta' the way!
+[64] How dare they, my{8}Earth Dragon!{6}{7}I won't forget this!
+[65] Those reckless{8}bastards!{6}{7}Trample and crush{8}them!
+[66] My plan was.... a{8}failure!
+
+@@ S09 SEC6  (misc)  [8 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of Kirchner
+[4] 
+[5] 
+[6] 
+[7] 
+
+@@ S09 SEC7  (summary)  [1 messages]
+[0] Scenario-10 "The{8}Castle on the Lake"{6}{7}Continuing their{8}march, the Baldean{8}troops surrounded the{8}castle on lake Valk,{8}defended by Kirchner.{6}{7}If they can breach{8}these walls, Castle{8}Dalsis will be in{8}sight.{6}{7}Winning Conditions -{8}Defeat of Kirchner{8}Losing Conditions -{8}Death of Ledin{6}{7}
+
+@@ S10 SEC5  (dialogue)  [64 messages]
+[0] We're here, it's the{8}Twin Castle of{8}Kaiser Digos!
+[1] It stands to reason{8}that Digos is at the{8}summit of this{8}castle.
+[2] All right, everyone,{8}our target is Kaiser{8}Digos!{6}{7}Forget the rest!{8}Follow me!
+[3] Ohhh? Is that little{8}Prince {2} I see{8}over there?{6}{7}As I recall, when we{8}stormed your{8}precious castle, you{8}scurried off alone{6}{7}and left all your{8}friends to die.{6}{7}He he he...
+[4] Prince, don't listen{8}to that man.{6}{7}Let me teach him{8}some manners.
+[5] Will you so{8}carelessly throw{8}away your life?{6}{7}If that's the case,{8}then come here!
+[6] Tch! We were too{8}late! Damn that{8}{2}!?{6}{7}Ledin, our last{8}match was a nice{8}warm-up, but this{8}ends today!
+[7] KISHAAAA!
+[8] ?! More monsters{8}have appeared?!
+[9] Impossible?!{6}{7}Are they're trying{8}to attack the castle{8}too?!
+[10] Lance! Courage is{8}one thing but to{8}continue like this{8}is suicide!
+[11] What nonsense! After{8}I'm done with them,{8}you're next!{6}{7}Wait your turn!
+[12] A strange object{8}quickly darted{8}across the sky.{6}{7}After passing,{8}something fell to{8}the ground.{6}{7}Obtained a Rune{8}Stone!
+[13] I won't be stopped{8}now!
+[14] You damn fools!{6}{7}He he he he...
+[15] To have fallen{8}before Digos...
+[16] No matter what it{8}takes, we're going{8}to reach Digos!
+[17] Augh!
+[18] After coming this{8}far, there's no way{8}I'll turn back!
+[19] Damn!{6}{7}You're going to have{8}to go on without me!
+[20] Hyaaaa!
+[21] Kyaa!
+[22] Ye scurvy dog!
+[23] Sink me!{6}{7}How'd these swabs{8}get the best of me?!
+[24] I'll never give up{8}the fight!
+[25] I can fight no{8}longer...{6}{7}I'm retreating!
+[26] Take this!
+[27] It's no use!
+[28] Forward! To victory!
+[29] To be bested here...{8}It is a disgrace.
+[30] Oh ho, and where do{8}you think you're{8}going?!
+[31] Kaiser Digos, please{8}help---{6}{7}Guhaa...!
+[32] Witness the power of{8}my magic!
+[33] Aaah...{6}{7}The sky... it looks{8}so... high...
+[34] The likes of you...{8}Defeat ME? Don't{8}make me laugh!
+[35] Tch... damn.{6}{7}I'll be waiting for{8}you above, you{8}Baldea pests!
+[36] BURN! BLAZE!{8}SMOLDER!
+[37] Gyaaa
+[38] Passing here will{8}cost you dearly!
+[39] Most impressive,{8}ladies and gentlemen{8}of Baldea. You've{8}managed to best{6}{7}me...
+[40] GYSHEEEE!
+[41] GYSHEEEE!
+[42] GYSHEEEE!
+[43] You don't deserve to{8}be my enemy!{6}{7}Die here!
+[44] Tch!
+[45] Lance, that's{8}enough!{6}{7}With that injury,{8}there's no way you{8}can continue to{8}fight!
+[46] You think to show me{8}mercy?! Never have I{8}been so insulted.
+[47] There's no need to{8}continue this{8}pointless battle!{6}{7}We only intend to{8}defeat Digos and{8}retrieve Langrisser.
+[48] You idiot, how can{8}someone like you{8}ever hope to defeat{8}his majesty?
+[49] If we don't recover{8}Langrisser, there{8}can never be peace.{6}{7}Because the seal of{8}Langrisser has been{8}broken, monsters are{8}awakening in our{6}{7}land!
+[50] ......{6}{7}I don't believe you.
+[51] Captain! Are you{8}okay?!{6}{7}Please come here,{8}hurry!
+[52] ...
+[53] Captain!
+[54] Remember this. Peace{8}cannot be attained{8}without power.{6}{7}Langrisser has that{8}power!{6}{7}His majesty desired{8}power to bring an{8}end to the wars.{6}{7}For that purpose{8}alone he sought{8}Langrisser.{6}{7}His majesty has{8}always been the{8}epitome of{8}righteousness.{6}{7}I will never believe{8}he can be defeated{8}by people like you.{8}Farewell.
+[55] Lance...
+[56] Digos is on the top{8}floor!{6}{7}We have to recover{8}Langrisser!
+[57] At last... the time{8}for our final battle{8}with Digos has come!
+[58] So many swabs have{8}died for his cause.{6}{7}Ho... be we really{8}able to stop him?
+[59] Come on, let's{8}hurry!
+[60] Lord {2}, there{8}appears to be two{8}entrances.
+[61] Alright. Let's{8}divide up into two{8}groups.{6}{7}Digos has to be on{8}the top floor.
+[62] W-Wait!! You damn{8}cowards!
+[63] 
+
+@@ S10 SEC6  (misc)  [8 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Ledin reaches the{6}{7}first
+[4] floor stairway
+[5] - Death of all{6}{7}enemies
+[6] 
+[7] 
+
+@@ S10 SEC7  (summary)  [3 messages]
+[0] Scenario-11 "Dalsis{8}Castle"{6}{7}Ledin and company were{8}able to capture Valk.{8}Furthermore, Lord{8}Hawking led an army{8}from Salrath to join{8}their forces in the{6}{7}fight.{6}{7}After careful{8}preparation, the{8}Baldea troops have{8}encircled Dalsis{8}Castle for a final{8}showdown with Kaiser{6}{7}Digos.{6}{7}Winning Conditions -{8}Ledin reaches the{8}first floor stairway -{8}Death of all enemies{8}Losing Conditions -{8}Death of Ledin{6}{7}
+[1] 
+[2] 
+
+@@ S11 SEC5  (dialogue)  [51 messages]
+[0] Where are we...?
+[1] So you brats are the{8}kids from Baldea...
+[2] Where is Kaiser{8}Digos?!
+[3] How regrettable.{6}{7}I almost feel bad{8}for you having come{8}all the way here.{6}{7}Because this is{8}where your life will{8}end.
+[4] Sink me! Be ye{8}joking?!{6}{7}Gangway, 'cause I'm{8}coming for ya!
+[5] Don't expect any{8}mercy this time.
+[6] Tch! You persistent{8}bastard!
+[7] So you brats from{8}Baldea are here at{8}last.{6}{7}I'll humor you and{8}enjoy this fight to{8}its fullest!
+[8] Digos!{6}{7}Stay right there! I{8}will definitely take{8}you down!
+[9] Hmph! No matter, a{8}brat's power will{8}never defeat me.{6}{7}HA HA HA HA!
+[10] This seems to be the{8}limit of my{8}strength...
+[11] At last, I will{8}avenge King Illzach{8}and Volkoff!
+[12] Ah!
+[13] Lady Narm, please{8}fall back!
+[14] Hey, you fool! You{8}want a taste of{8}this?!
+[15] Damn! My arm has had{8}it! You'll have to{8}handle the rest!
+[16] Wha---?!
+[17] Kyaaa!
+[18] Avast! Don't think{8}I'll let ya slip{8}away!
+[19] Blimey!{6}{7}I scarce believe{8}I've been bested by{8}such weaklings!
+[20] Digos must pay the{8}price for reviving{8}evil!
+[21] Let's head straight{8}for Digos's room!
+[22] Aaa!
+[23] I haven't come this{8}far just to fail{8}now!
+[24] Kuu!{6}{7}Is this it...
+[25] Have at you!
+[26] Gah!
+[27] I won't let you{8}pass!
+[28] For the glory of the{8}Dalsis Empire!
+[29] You bastard! This is{8}where you die!
+[30] I can't let you{8}pass! I can't...{8}guh... GWAAAH!
+[31] I'll kill anyone who{8}threatens the{8}Kaiser!
+[32] Impossible... How{8}can I... aaaugh!
+[33] Digos!{6}{7}I know you're in{8}there!{6}{7}Return Langrisser to{8}me!
+[34] Hoo... it's the{8}little Baldean brat.
+[35] Digos! Have you any{8}idea what you've{8}done?!
+[36] Feh! Nonsense!{6}{7}Might makes right!{6}{7}He who has power{8}controls the world!
+[37] Your wicked thoughts{8}awaken evil and will{8}drive the world into{8}ruin!
+[38] Silence, boy! Once I{8}crush you, the world{8}is mine!
+[39] I'll kill you all!
+[40] I should have killed{8}you when I had the{8}chance...{6}{7}Kaiser Digos, please{8}kill him for me...
+[41] I will avenge my{8}apprentices!
+[42] Now, I think it's{8}time for me to join{8}everyone else...{6}{7}Wait for me...
+[43] DIE!
+[44] I... I never{8}expected...{6}{7}Gwaaa!
+[45] I... I never{8}expected...{6}{7}Gwaaa!
+[46] Making it this far{8}is worthy of praise.{6}{7}But you will never{8}defeat me!
+[47] Obtained Langrisser!
+[48] Obtained the Masayan{8}Sword!
+[49] 
+[50] 
+
+@@ S11 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of Ledin
+[3] - Defeat of Digos
+[4] 
+[5] 
+[6] 
+[7] 
+[8] 
+
+@@ S11 SEC7  (summary)  [4 messages]
+[0] Scenario-12 "Twin{8}Castle"{6}{7}Ledin and company{8}broke into two groups{8}as they entered Twin{8}Castle, seeking the{8}room where Digos is.{8}Their last battle is{6}{7}at hand.{6}{7}Winning Conditions -{8}Defeat of Digos Losing{8}Conditions - Death of{8}Ledin{6}{7}
+[1] 
+[2] 
+[3] 
+
+@@ S12 SEC5  (dialogue)  [60 messages]
+[0] Why are there so{8}many stone statues{8}in this town?
+[1] ?! Something's{8}coming at us from{8}our flanks!
+[2] AAAH! They're{8}Basilisks!
+[3] What?!{6}{7}Then these{8}statues... Gods,{8}they're people!
+[4] We must remain{8}vigilant. We risk{8}being petrified{8}ourselves.
+[5] What can we do?{8}There must be some{8}way to turn them{8}back...
+[6] Hmmm... this{8}mirror...?{6}{7}Whoa! It lit up!
+[7] What is this{8}mirror...?{6}{7}This mirror.... this{8}mirror...{6}{7}It's... It's{8}glowing?!
+[8] My body... I can{8}move!
+[9] Has the stone curse{8}been broken?!{6}{7}All forces, charge!{8}Crush every last one{8}of these lizards!
+[10] Lance!{6}{7}Why are you here?!
+[11] Save it!{6}{7}First, let's kill{8}every last one
+[12] of these lizard{8}bastards! I{8}understand.{6}{7}Everyone, let's go!
+[13] We'll slay every{8}last one!
+[14] I can't believe we{8}lost to monsters...
+[15] Take this!
+[16] I can't fight{8}anymore.{6}{7}I leave the rest to{8}you!
+[17] Damn monsters!!!
+[18] Damn!{6}{7}I can't move my leg!{8}You'll have to take{8}care of them for me!
+[19] Everyone, be{8}careful! We have to{8}avoid being turned{8}to stone!
+[20] Chris, are you{8}okay?!
+[21] Yes!{6}{7}I just need a rest!
+[22] Arrr...these scurvy{8}monsters! Kill every{8}bloody one of 'em!
+[23] I wonder... is{8}someone controlling{8}these monsters from{8}the shadows?
+[24] That monster seems{8}to have done{8}something to the{8}people.
+[25] You won't escape{8}from me!
+[26] I can't do anything{8}more.{6}{7}I'm beaten this{8}time.
+[27] Don't move!
+[28] I was careless...
+[29] Advance!
+[30] Ngh...{6}{7}I leave the rest to{8}you!
+[31] You bastards, how{8}dare you turn me{8}into a garden{8}ornament!{6}{7}I'll kill every last{8}one of you!
+[32] Lance, are you okay?
+[33] This is nothing!
+[34] Leave the rest to{8}us!
+[35] Sorry!
+[36] Kyaaa!
+[37] Kyaaa!
+[38] Well, that looks{8}like the last of{8}them.{6}{7}So Lance, will you{8}explain why you're{8}here like you{8}promised?
+[39] It looks like that's{8}the last of them...
+[40] My body... Ha ha! I{8}can move again!
+[41] Is the stone curse{8}breaking?
+[42] Lance!{6}{7}Why are you here?!
+[43] GYOGYOOO!
+[44] PUSHAAA!
+[45] GYOGYOOO!
+[46] GAEEEN!
+[47] GUGAAAA!
+[48] GOOON!
+[49] GUGAAAA!
+[50] GAEEEN!
+[51] Ever since I fled{8}Dalsis, these{8}monsters have been{8}hounding me.{6}{7}Eventually, they{8}caught me here.{6}{7}It seems they are{8}getting stronger by{8}the day....{6}{7}At this rate, no{8}land will be safe{8}from their path of{8}destruction.
+[52] ...{6}{7}It's because the{8}seal on Langrisser{8}has been shattered;{8}this evil has been{6}{7}released into the{8}world.
+[53] It appears there was{8}truth to that story{8}of the sword sealing{8}away a great evil.{6}{7}In this case, I'll{8}cooperate with you.{6}{7}However, only until{8}the monsters are{8}defeated.{6}{7}After that, we{8}finish our battle.
+[54] In that case, we{8}both need to live{8}through this.
+[55] Heh, it would seem{8}so.{6}{7}Try not to get{8}yourself killed,{8}Ledin.
+[56] The same to you,{8}Lance.
+[57] 
+[58] 
+[59] 
+
+@@ S12 SEC6  (misc)  [11 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of all{6}{7}enemies
+[4] 
+[5] 
+[6] - All commanders{6}{7}turned
+[7] to stone
+[8] 
+[9] 
+[10] 
+
+@@ S12 SEC7  (summary)  [3 messages]
+[0] Scenario-13 "The{8}Village of Stone"{6}{7}Though Digos was{8}defeated, a new battle{8}has begun. With{8}Langrisser's seal{8}broken, evil has been{8}unleashed on the world{6}{7}once again.{6}{7}Ledin and company{8}discover a village{8}that has been turned{8}to stone by the powers{8}of darkness.{6}{7}Winning Conditions -{8}Defeat of all enemies{8}Losing Conditions -{8}Death of Ledin - All{8}commanders are turned{8}to stone{6}{7}
+[1] 
+[2] 
+
+@@ S13 SEC5  (dialogue)  [69 messages]
+[0] Your Highness, the{8}situation is dire!{6}{7}A pack of werewolves{8}is descending upon{8}the town!
+[1] Your Highness, it's{8}a disaster!{6}{7}The town is under{8}siege by a horde of{8}werewolves!
+[2] What?!{6}{7}They need our help!
+[3] FYA HA HA HA!{6}{7}I'm afraid I simply{8}cannot allow that to{8}happen, can I?{8}Prince of Baldea...
+[4] Who's there?!
+[5] Oh ho---forgive me.{8}How dreadfully rude{8}of me.{6}{7}You may call me{8}Nagya... I have a{8}feeling we're going{8}to get to know each{6}{7}other VERY well...
+[6] I don't care. I{8}suggest you get out{8}of my way!
+[7] Ah, you see, that{8}poses a bit of a{8}problem.{6}{7}It would make our{8}holy god quite{8}pleased to have{8}these villagers as a{6}{7}sacrifice. I'd hate{8}to disappoint him.
+[8] HYA HYA HYA!{6}{7}It's the most{8}elegant solution. Go{8}and slaughter{8}everyone! Kill them!{6}{7}Kill all of them!
+[9] WAOOOON!
+[10] WAOOOON!
+[11] Damn!{6}{7}They have the town{8}surrounded...!
+[12] Quickly, everyone!{6}{7}Prioritize the{8}safety of the{8}villagers!
+[13] Aye aye!
+[14] I can't let you do{8}as you please!
+[15] It's useless...{6}{7}At this rate the{8}villagers...
+[16] Kyaaa!
+[17] Lady Narm!{6}{7}Are you all right?!
+[18] I must withdraw to{8}tend my wounds.{6}{7}Take care of{8}yourselves!
+[19] You're done!
+[20] Damn!{6}{7}My knee is shot!{8}You'll have to{8}handle it from here.
+[21] Hurry, we have to{8}save everyone!
+[22] Kyaaa!
+[23] I be no soft-bellied{8}landlubber, savvy?!
+[24] Kuh, I've failed!
+[25] Kuuu!
+[26] It's useless...
+[27] I won't let you have{8}your way!
+[28] Damn!
+[29] Vile abomination!
+[30] Blast!{6}{7}Is this the end...?
+[31] This is all because{8}my kingdom stole{8}Langrisser... What{8}have we done...?{6}{7}We must find a way{8}to reseal this evil.
+[32] I won't let you{8}escape with your{8}lives!
+[33] Tch!{6}{7}I've still got a{8}long ways to go...
+[34] Kuu!
+[35] This.... this is{8}it...{6}{7}Everyone from{8}Baldea...{6}{7}... the rest... is{8}in your hands...
+[36] Kyaaaa! Please, help{8}me!
+[37] All citizens! Take{8}shelter in the{8}center of town!{6}{7}The monsters can't{8}be allowed further{8}into the town!
+[38] Kyaaa!
+[39] Killing one of these{8}beasts does nothing!{6}{7}There's just no end{8}to them!
+[40] My luck has run{8}out...
+[41] Wh- What?!{6}{7}The villagers are{8}being massacred...{6}{7}I don't have the{8}strength to save{8}them...
+[42] GUWAAAAA!
+[43] GUWAAAAA!
+[44] GUWAAAAA!
+[45] GUWAAAAA!
+[46] GUWAAAAA!
+[47] GUWAAAAA!
+[48] Allow me to{8}enlighten you on the{8}magnificence of our{8}god!
+[49] Regrettably, today's{8}festivities must{8}come to an end.{6}{7}However, now that{8}the Prince of{8}Darkness, Lord{8}Böser, has{6}{7}returned... your{8}defeat is all but a{8}certainty!{6}{7}Until our paths{8}cross again,{8}Descendants of{8}Light.
+[50] Kyaaa! Save me!
+[51] Kyaaa!
+[52] It seems everyone is{8}safe.
+[53] Thank you for saving{8}us.
+[54] I deeply thank you.{6}{7}It was only by your{8}help that everyone{8}is alive.
+[55] Think nothing of it.{8}It was simply our{8}duty.
+[56] Prince {2}, for{8}your help, we'd like{8}to give you our{8}town's secret{6}{7}treasure.
+[57] Obtained the Crown!
+[58] Thank you, I'm sure{8}it will aid us.
+[59] It's something to{8}remember our town's{8}eternal gratitude{8}by.
+[60] But Lord Ledin.{6}{7}Who exactly is{8}Böser?
+[61] However, Lord{8}{2}.{6}{7}What kind of a man{8}is this Böser?
+[62] However, Lord{8}{2}.{6}{7}What kind of a man{8}is this Böser?
+[63] I don't really know.{6}{7}Jessica, do you know{8}anything about him?
+[64] I do.{6}{7}Long ago, there was{8}a man by the name of{8}Böser, who attempted{8}to revive his dark{6}{7}god, Chaos.{6}{7}Since Nagya called{8}him the "Prince of{8}Darkness," I fear{8}they are the same{6}{7}man.
+[65] We know, at least,{8}that evil has been{8}awakened.{6}{7}It seems our fight{8}has become for the{8}very future...
+[66] 
+[67] 
+[68] 
+
+@@ S13 SEC6  (misc)  [10 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of all{6}{7}enemies
+[4] 
+[5] 
+[6] - Death of all NPCs
+[7] 
+[8] 
+[9] 
+
+@@ S13 SEC7  (summary)  [2 messages]
+[0] Scenario-14 "Wolf{8}Pack"{6}{7}After rescuing Lance{8}from the curse of{8}stone, he agreed to{8}help Ledin to reseal{8}the evil.{6}{7}The town they now{8}approach has become{8}the victim of a{8}predatory pack of{8}werewolves.{6}{7}The pack seems to be{8}commanded by a man{8}controlling an evil{8}aura. Their new battle{8}has already begun...{6}{7}Winning Conditions -{8}Defeat of all enemies{8}Losing Conditions -{8}Death of Ledin - Death{8}of all NPCs{6}{7}
+[1] 
+
+@@ S14 SEC5  (dialogue)  [72 messages]
+[0] Your Highness, we{8}have a serious{8}problem!{6}{7}An enormous dragon{8}is heading right at{8}us!
+[1] We can't allow it to{8}reach the town!{8}Evacuate the{8}citizens, quickly!
+[2] It's foolish for us{8}to fight a dragon by{8}ourselves.
+[3] Lord {2}.
+[4] What is it, Father?
+[5] There's an old yarn{8}'bout a great fire{8}spirit slumbering in{8}the mountains{6}{7}north-west of here.{6}{7}With its help, we{8}may stand a fighting{8}chance against that{8}blasted dragon.
+[6] I see... Then we{8}must try.
+[7] The dragon has{8}crossed the{8}shoreline!
+[8] Damn! Can we really{8}not stop it?!
+[9] The dragon is{8}heading right for{8}the town!{6}{7}We have to find a{8}way to stop it!
+[10] I won't lose!
+[11] Is this the end...?
+[12] Take this, you damn{8}monster!
+[13] Impressive... They{8}were pretty tough,{8}like we thought...
+[14] HRAAAGH!
+[15] Damn!{6}{7}It's all up to you{8}now!
+[16] I'll try my hardest{8}too!
+[17] Kyaa!
+[18] Ho, me hearties!{8}This be more fun{8}than a barrel of{8}grog!
+[19] Arrr... me bones be{8}weary!{6}{7}I be forced to shove{8}off...
+[20] Your assault ends{8}here!
+[21] Ah...
+[22] Prepare to meet your{8}end!
+[23] Kuuu....
+[24] To battle!
+[25] Curses!
+[26] You're not getting{8}away from me!
+[27] It seems... ... I am{8}beaten...
+[28] You think you can do{8}as you please in{8}this village?!
+[29] Damn it! I'm{8}surrounded!
+[30] Muu... how{8}regrettable...
+[31] You godless fool!
+[32] Heh... reckon my{8}time's up.{6}{7}Seems the Goddess is{8}finally callin' my{8}number...
+[33] Kyaaa!{6}{7}Monsters!!
+[34] Kyaaa!{6}{7}Mommy!
+[35] Ah! The fire giant{8}is moving!
+[36] Ah! The flame giant{8}is moving!
+[37] Ah! The flame giant{8}is moving!
+[38] KISHAAAA!
+[39] Come, take your{8}stand.{6}{7}Face the{8}Ever-Burning and{8}see--- you are but a{8}flickering flame{6}{7}before the fury of{8}my inferno!
+[40] Be utterly consumed,{8}and crumble into{8}ash!
+[41] My flame flickers{8}low...{6}{7}My time here is at{8}its end, and I now{8}return unto the{8}spirit realm.
+[42] GUWAAAA!
+[43] GIEEEE!
+[44] GIEEEE!
+[45] GUWAAAA!
+[46] Reduce this city to{8}ash! Let not a{8}single soul escape{8}the inferno!{6}{7}HYA HYA HYA HYA!!
+[47] KISHAAAA!
+[48] Twice now you have{8}humiliated me.{6}{7}I won't forget about{8}this!
+[49] O High King of the{8}Eternal Flame! He{8}who burns red as the{8}sun!{6}{7}Give ear unto my{8}cry, O Spirit, and{8}come quickly to our{8}aid!
+[50] Speak, little{8}spark---{6}{7}Who is it that{8}rouses the{8}Ever-Burning from{8}his rest?
+[51] I am the prince of{8}Baldea, {2}.{6}{7}This town is being{8}attacked by a great{8}dragon.{6}{7}We need your help to{8}save them!
+[52] Baldea...?{6}{7}Then you are of the{8}seed of Elthlead...{6}{7}Very well---I shall{8}join my flame to{8}your cause.
+[53] The dragon is{8}escaping!
+[54] The beast is{8}fleeing!
+[55] This is our chance!{6}{7}Now that it's{8}weakened, we can{8}pursue it and end{8}this for good!
+[56] Sir!
+[57] By your command!
+[58] Highness, take this.
+[59] Obtained a Rune{8}Stone!
+[60] But to think Nagya{8}would appear...{6}{7}Is it possible that{8}he was the one{8}controlling the{8}monsters?
+[61] I have reason to{8}believe that is the{8}case{6}{7}Monsters rarely{8}strike with such{8}coordination.
+[62] That may be so.{6}{7}Normally, monsters{8}would never attack{8}people in such an{8}organized manner.
+[63] Are the monsters{8}also in response to{8}the darkness...?{6}{7}Oh, by the way,{8}Jessica, what did{8}the spirit mean by{8}'Elthlead'?
+[64] That's what the{8}kingdom of Baldea{8}was called in{8}ancient times.
+[65] I see...
+[66] So, who will join us{8}in stopping the{8}dragon?
+[67] The town...{6}{7}The town is{8}burning...
+[68] GARUUU!
+[69] WOOOON!
+[70] 
+[71] 
+
+@@ S14 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of the evil{6}{7}dragon
+[4] 
+[5] 
+[6] - Death of all NPCs
+[7] 
+[8] 
+
+@@ S14 SEC7  (summary)  [1 messages]
+[0] Scenario-15 "Cry of{8}the Demonic Dragon"{6}{7}Like a chorus of evil,{8}demons began appearing{8}one after another in{8}the land.{6}{7}An evil dragon, one of{8}the strongest of all{8}demons, appeared{8}before Ledin seeking{8}to take Langrisser.{6}{7}To save the people of{8}the village, Ledin{8}engaged in a desparate{8}fight.{6}{7}Winning Conditions -{8}Defeat of the evil{8}dragon Losing{8}Conditions - Death of{8}Ledin - Death of all{8}NPCs{6}{7}
+
+@@ S15 SEC5  (dialogue)  [59 messages]
+[0] Tch! That damn{8}dragon, it must've{8}escaped here in{8}quite a panic...
+[1] That dragon... Why{8}did it escape here?
+[2] I'm getting creeped{8}out by this cave...
+[3] Stay sharp. We seem{8}to have entered the{8}dragon's lair.
+[4] Maybe it's the{8}beast's lair. Tread{8}carefully.
+[5] Be that as it may,{8}let's move out!
+[6] Stay focused! The{8}dragon remains a{8}fearsome foe, but we{8}will slay it{6}{7}regardless!
+[7] Used for males who{8}Grabs Dragon slayer{8}How cruel... For the{8}dragon to have{6}{7}killed someone like{8}that...{6}{7}Hmm?!{6}{7}This must be the{8}legendary Dragon{8}Slayer!{6}{7}The sword used by{8}the hero...{6}{7}Rest warrior, I'll{8}take over your{8}mission and see the{8}beast is slain once{6}{7}and for all.
+[8] Used for females who{8}Grabs Dragon slayer{8}How cruel... this{8}looks like the{6}{7}handiwork of a{8}dragon.{6}{7}!?{6}{7}This must be the{8}legendary Dragon{8}Slayer!{6}{7}The sword used by{8}the hero...{6}{7}Rest warrior, I'll{8}take over your{8}mission and see the{8}beast is slain once{6}{7}and for all.
+[9] Obtained the Dragon{8}Slayer
+[10] Obtained a Rune{8}Stone!
+[11] Obtained a Rune{8}Stone!
+[12] Obtained the Crown!
+[13] We're breaking{8}through!
+[14] Damn...is it truly{8}impossible to slay{8}this dragon?
+[15] Let's go!
+[16] To be done in this{8}way...
+[17] Bring it on!
+[18] Damn! My weapon has{8}had it! You'll have{8}to handle the rest.
+[19] Yaaaa!
+[20] Lord Leeeedin!
+[21] CHRIS!{6}{7}That's enough! Fall{8}back!
+[22] Gangway, swabs!
+[23] Ku, I've failed...
+[24] Prepare yourself!
+[25] It's useless...
+[26] I won't let you get{8}away!
+[27] It seems I was{8}careless...
+[28] Test your mettle{8}against my blade!
+[29] Forgive me,{8}Highness... I have{8}reached my limit.
+[30] If you get{8}surrounded, don't{8}panic and flail your{8}sword.{6}{7}A single strike that{8}hits its mark is{8}better than twenty{8}frantic misses.
+[31] Heh... how foolish.
+[32] How could I have{8}been defeated?!
+[33] GISHAAAA!
+[34] KISHAAAA!
+[35] It's defeated at{8}last...
+[36] Used by whoever had{8}the Dragon Slayer{8}The sword....{6}{7}The Dragon Slayer...{8}vanished...?
+[37] Used by whoever had{8}the Dragon Slayer{8}Your Highness,{8}what's going on...?
+[38] Used by whoever had{8}the Dragon Slayer{8}Your Highness,{8}what's going on...?
+[39] That sword was a{8}manifestation of the{8}hero's will...
+[40] Perhaps with the{8}dragon defeated and{8}its purpose served,{8}its existence came{6}{7}to an end...
+[41] Perhaps with the{8}dragon defeated and{8}its purpose served,{8}its existence came{6}{7}to an end...
+[42] How sad...
+[43] Regarding that slate{8}we recovered, it{8}appears to be{8}written in an{6}{7}ancient script...
+[44] At any rate, that{8}slate we found{8}before seems to be{8}written in an{6}{7}ancient script...
+[45] What is this?!{6}{7}It looks like an{8}ancient record of{8}the Baldea Kingdom!{6}{7}"When the sorcerer{8}Böser unleashed the{8}powers of darkness,{8}a shadow was cast{6}{7}over the entire{8}world..."{6}{7}"When this happened,{8}King Sieghart of{8}Elthlead led an army{8}of light to clash{6}{7}with the army of{8}darkness..."{6}{7}"With Langrisser,{8}the darkness was{8}returned to Velzeria{8}from whence it came,{6}{7}to dwell forever in{8}nothingness..."
+[46] Velzeria...{6}{7}Could it be the{8}source of the evil{8}we now face?
+[47] Velzeria...{6}{7}Could it be the{8}source of the evil{8}we now face?
+[48] Then, Your Highness!
+[49] Then, Your Highness!
+[50] To strike down the{8}darkness and restore{8}the seal...{6}{7}This is our{8}mission... the{8}mission of Baldea!{6}{7}With the full might{8}of our army, we{8}march to invade{8}Velzeria!
+[51] GYSHAAA!
+[52] GYAAA!
+[53] PUZUU!
+[54] BWOOON!
+[55] GYAAA!
+[56] Damn you...
+[57] BWOOON!
+[58] 
+
+@@ S15 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of the{6}{7}dragon
+[4] 
+[5] 
+[6] 
+[7] 
+[8] 
+
+@@ S15 SEC7  (summary)  [2 messages]
+[0] Scenario-16 "In the{8}Deepest Black"{6}{7}After an extreme{8}battle, Ledin{8}succeeded in repelling{8}the demonic dragon.{6}{7}However, the dragon{8}was yet undefeated.{8}Having sustained{8}serious injury, it{8}retreated to a cave.{6}{7}Ledin and company have{8}formed a line in the{8}valley where the{8}beast's cave lies. It{8}is said that within{8}lies the Dragon{6}{7}Slayer, a sword used{8}by a hero to slay the{8}beast in ancient{8}times...{6}{7}Winning Conditions -{8}Defeat of the dragon{8}Losing Conditions -{8}Death of Ledin{6}{7}
+[1] 
+
+@@ S16 SEC5  (dialogue)  [63 messages]
+[0] Welcome, descendants{8}of Elthlead.
+[1] Who are you?!
+[2] My name is Böser.{6}{7}I'm the lord of{8}Velzeria---nay, the{8}master of this{8}entire world.
+[3] What did you say?!{6}{7}I won't let you do{8}as you please with{8}this world!
+[4] Heh... You are a{8}rather lively bunch.{6}{7}Nicolis, Nagya, do{8}be kind and{8}entertain our guests{8}for a while!
+[5] As you command, My{8}Lord.{6}{7}I shall allow them a{8}fleeting glimpse of{8}my true power...{6}{7}O ye who lurk within{8}the hollows of the{8}void...{6}{7}Master of deceit and{8}weaver of illusions.{6}{7}Hearken to my call{8}and grant unto{8}me...An awaiting{8}vessel for your vast{6}{7}powers!{6}{7}Suecia Nuel Kaos.{8}Mulvi... Ricohn!
+[6] Nngh! My head...!
+[7] Aaah! My head...
+[8] Aaah! My head...
+[9] Nngh! My head...!
+[10] ?! What's wrong?!
+[11] He he he... I merely{8}bestowed upon her a{8}simple hex to cloud{8}her senses.{6}{7}Your dear friend{8}will find the{8}prospect of your{8}murder... quite{6}{7}enchanting.
+[12] You can't get away{8}with this!
+[13] I can't believe I'd{8}fall here...
+[14] Prepare yourself!
+[15] This... this cannot{8}be...!
+[16] This will finish{8}you!
+[17] Damn!{6}{7}He got me! I'm{8}leaving it to you!
+[18] Yaaa!
+[19] Kyaaa!
+[20] Don't ye be lookin'{8}down on this{8}corsair!!
+[21] Damn it!
+[22] My prince, I have an{8}idea.{6}{7}If you can defeat{8}Nicolis, there's a{8}chance it may break{8}his spell.
+[23] I understand.{6}{7}In that case let's{8}hurry and target{8}Nicolis!
+[24] !?
+[25] Was my magic too{8}weak...?
+[26] I've come this far,{8}I won't run away!
+[27] Please see to the{8}rest!
+[28] Onward!
+[29] Forgive me, Prince.{6}{7}must fall back for a{8}time.
+[30] Leave Nicolis to me!{6}{7}I'll hurry and{8}dispel his magic!
+[31] I won't let you{8}return alive!
+[32] Tch!{6}{7}Is this all I can{8}do?
+[33] GUGAAAA!
+[34] GIEEEEE!
+[35] GUGAAAA!
+[36] GIEEEEE!
+[37] GUGAAAA!
+[38] GIEEEEE!
+[39] GUGAAAA!
+[40] GIEEEEE!
+[41] GUGAAAA!
+[42] GIEEEEE!
+[43] I suppose it's time{8}to stop the games. I{8}shall unleash my my{8}true resolve.
+[44] Futile! You truly{8}believe you can{8}break my{8}enchantment?{6}{7}A gnat like you{8}could never hope to{8}rival my genius!
+[45] Impossible... My{8}threads... they have{8}been severed?!{6}{7}I shall not forget{8}this insolence!
+[46] Huh?! What... What{8}was I doing?
+[47] You're okay now!{6}{7}You were ensnared by{8}Nicolis's dark{8}sorcery.
+[48] Eh?!{6}{7}What am I doing over{8}here?
+[49] You're okay now!{6}{7}You were ensnared by{8}Nicolis's dark{8}sorcery.
+[50] UHYA HYA HYA!{6}{7}I shall do the world{8}a favor and{8}exterminate you{8}little parasites.
+[51] Have you grasped the{8}majesty of our god{8}yet?!{6}{7}Resistance is like{8}trying to hold back{8}the tide!
+[52] Gyaaah!{6}{7}D-damn it all!! I'm{8}gonna make you pay{8}for this!{6}{7}Just you wait!
+[53] Pointing your sword{8}at me is foolish{8}indeed.
+[54] For a human you've{8}done quite well.{6}{7}But we will meet{8}again.
+[55] The time has come{8}for you to make a{8}choice.{6}{7}Until now, I've{8}given you the{8}opportunity to flee{8}and spare your{6}{7}lives.{6}{7}But should you{8}persist, I will{8}eagerly await you in{8}the underground{6}{7}sanctuary.
+[56] Quickly! We're only{8}a little way from{8}Velzeria Castle!{6}{7}Let's move out!
+[57] Yes sir!
+[58] Yes sir!
+[59] Böser!{6}{7}The time is at hand!{8}We shall defeat you,{8}and with Langrisser,{8}seal you and your{6}{7}henchmen away{8}forever!
+[60] 
+[61] 
+[62] 
+
+@@ S16 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of all{6}{7}enemies
+[4] except Böser
+[5] 
+[6] 
+[7] 
+[8] 
+
+@@ S16 SEC7  (summary)  [2 messages]
+[0] Scenario-17 "The{8}Forbidden Land,{8}Velzeria"{6}{7}Thanks to the tablet,{8}Ledin learned of the{8}dwelling of the prince{8}of darkness. History{8}has begun to repeat{8}itself as descendants{6}{7}of light once again{8}wield Langrisser to{8}face Velzeria...{6}{7}Winning Conditions -{8}Defeat of all enemies{8}except Boser Losing{8}Conditions - Death of{8}Ledin{6}{7}
+[1] 
+
+@@ S17 SEC5  (dialogue)  [69 messages]
+[0] Could these be the{8}ruins of{8}Velzeria...?
+[1] Oh, you're here at{8}last. I was getting{8}tired of waiting for{8}you.
+[2] Step aside, or I'll{8}cut you down!
+[3] A charming idea, but{8}no. I'm afraid I{8}must refuse.{6}{7}You'll find I'm not{8}the same man as the{8}one you faced{8}before.{6}{7}Well, now I'll show{8}you the new power{8}granted to me by my{8}master Nicolis!
+[4] Lance (If Lance is{8}Present in Level){8}Follows Nagya first{8}line Out of my way,{6}{7}unless you've a mind{8}to die!
+[5] Nagya (If Lance is{8}Present in Level){8}Follows above A{8}charming idea, but{6}{7}no. I'm afraid I{8}must refuse.{6}{7}You'll find I'm not{8}the same man as the{8}one you faced{8}before.{6}{7}Well, now I'll show{8}you the new power{8}granted to me by my{8}master Nicolis!
+[6] Great Neptune?!
+[7] What?!
+[8] I call upon thee, O,{8}eternal spirit of{8}the Earth.{6}{7}Take this life I{8}bestow and act now{8}as my own flesh and{8}blood!{6}{7}Gordith, Zarath,{8}Momoch!
+[9] What?! The{8}pillars... They've{8}been transformed{8}into giants!
+[10] What is that...? The{8}pillars, the pillars{8}are shifting into{8}giants!
+[11] Everyone, listen up!{6}{7}Those things are{8}golems!
+[12] Keep your guard up!{6}{7}Those are Golems!
+[13] I won't lose!
+[14] HYA HYA HYA HYA...{6}{7}Oh, how I have{8}enjoyed this.
+[15] Everyone, I'm{8}sorry...
+[16] Har! That scurvy{8}dog!{6}{7}Ignore the heaps of{8}stone! It be Nagya{8}we're after!
+[17] I won't let you stop{8}me!
+[18] I... I can't go{8}on...
+[19] You bastard!
+[20] Damn!
+[21] Iyaaa!
+[22] Lord {2}, I'm{8}sorry...
+[23] Gangway!
+[24] Arrr!{6}{7}I've been caught{8}with me boots off...
+[25] Can you withstand{8}the blaze of my{8}fighting spirit?
+[26] Ahhh...
+[27] Prepare to die!
+[28] Kuh!
+[29] I will not allow you{8}to treat this world{8}as your plaything!
+[30] I let my guard{8}down...
+[31] Try to dodge my{8}blade!
+[32] Nagya!{6}{7}You and your demon{8}filth have taken too{8}many people I cared{8}about.{6}{7}Your life is nothing{8}but evil!
+[33] W-Wait! Spare me!{6}{7}I'll give you{8}anything---gold,{8}power---hell, I'll{8}find you any{6}{7}beautiful women you{8}want!
+[34] Die, you piece of{8}filth!
+[35] Tch!
+[36] GYOGYOOO!
+[37] GYOGYOOO!
+[38] GYSHEEEE!
+[39] GUEEEE!
+[40] GUEEEE!
+[41] Well, I suppose it{8}is about time you{8}put them out of{8}their misery.
+[42] Yes sir!
+[43] Let's go!
+[44] Heh heh heh...{6}{7}DIE!
+[45] Wh-What?!
+[46] Is this it...?
+[47] I'll take your{8}filthy lives!
+[48] Ugahhhh!
+[49] Now, my dear{8}adorable golems...{6}{7}Trample those{8}nuisances!
+[50] Gaaah!{6}{7}What are you doing,{8}you worthless heaps{8}of rubble?! Flatten{8}them! Now!
+[51] Rot in hell!
+[52] Eeeeek!{6}{7}No... help me! I...{8}don't... want...{8}...... to die...
+[53] ......
+[54] Eeeeek!{6}{7}No... help me! I...{8}don't... want...{8}...... to die...
+[55] How foolish...
+[56] Lord {2}!{6}{7}A massive war party{8}of enemies is{8}approaching!
+[57] Your Highness!{6}{7}Enemy reinforcements{8}are approaching from{8}the rear!
+[58] What?!{6}{7}They must be getting{8}desperate. Everyone,{8}we have to move!{8}Now!
+[59] {2}. Go.{6}{7}I'll hold them off.
+[60] Lance!{6}{7}You can't! Even for{8}you... this is{8}suicide!
+[61] I'll be fine, Narm.{8}You needn't worry.
+[62] ... Please. You have{8}to come back... to{8}me.
+[63] That's enough. You{8}lot need to get{8}moving!{6}{7}Everyone! Don't get{8}yourselves killed!
+[64] Lance, don't you die{8}either.
+[65] Farewell!
+[66] 
+[67] 
+[68] 
+
+@@ S17 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of Nagya
+[4] 
+[5] 
+[6] 
+[7] 
+[8] 
+
+@@ S17 SEC7  (summary)  [4 messages]
+[0] Scenario-18 "Within{8}the Ruins"{6}{7}Finally, Ledin and{8}company have{8}penetrated Velzeria.{8}Amazingly enough,{8}ruins of the ancient{8}battle of light and{6}{7}dark still dot the{8}cursed land.{6}{7}Through the dark magic{8}of Nicolis, Nagya, who{8}had been defeated,{8}appeared before them{8}once aghain.{6}{7}Winning Conditions -{8}Defeat of Nagya Losing{8}Conditions - Death of{8}Ledin{6}{7}
+[1] 
+[2] 
+[3] 
+
+@@ S17 SEC8  (endings)  [52 messages]
+[0] With the battle{8}ended, he was{8}appointed the leader{8}of Baldea's cavalry.
+[1] Several years later{8}in the midst of{8}battle, an accident{8}caused him to be{6}{7}gravely injured by{8}his own sword.{6}{7}After it was{8}removed, his breath{8}gently came to a{8}halt as he passed{6}{7}on.
+[2] His attitude and{8}action on the{8}battlefield brought{8}many victories.{6}{7}Eventually he gained{8}fame as the greatest{8}of all horsemen.
+[3] After the battle, he{8}returned to the{8}fortess of Anzel{8}once again to begin{6}{7}a border patrol.
+[4] But several days{8}later, he met with{8}an attack from a{8}band of thieves and{6}{7}lost his life in the{8}confusion.
+[5] Rarely were there{8}any more cases of{8}theivery or monster{8}attacks, but for the{6}{7}most part he lived{8}out the remainder of{8}his life quietly.
+[6] Having given up{8}seclusion, she{8}stayed in Baldea and{8}a magic instructor{6}{7}and senior advisor{8}to Ledin.{6}{7}She devised a new{8}system of laws for{8}the country and led{8}it into an age of{6}{7}great prosperity.
+[7] However, an assassin{8}was sent from a{8}hostile country and{8}so her life came to{6}{7}end early.
+[8] The laws of Baldea{8}become a model to{8}many other kingdoms{8}and her fame spread{6}{7}accross the{8}continent.
+[9] Having tired of{8}battle, she went{8}into seculsion to{8}begin deciphering a{6}{7}demonic text{8}recorded in ancient{8}times.
+[10] But her knowledge{8}was limited, and in{8}her travels, she{8}learned to her{6}{7}disappointment that{8}it was impossible to{8}decipher.
+[11] Because of her{8}efforts, lost{8}knowledge was{8}restored to the{6}{7}people, which in{8}turn, improved their{8}lives.
+[12] No one was sure what{8}happened to him{8}after his abupt{8}disappearance.
+[13] Several years later,{8}he went to battle a{8}great magician who{8}was attempting to{6}{7}take over a kingdom.
+[14] He defeated the{8}wizard and saved the{8}princess. He was{8}allowed to marry the{6}{7}princess as a hero{8}of the country.
+[15] Somehow due to an{8}injury from the{8}wizard, his body{8}began to{6}{7}deteriorate. Over{8}time, this resulted{8}in his death.
+[16] However, it become{8}involved in a war{8}with a neighboring{8}kingdom and news{6}{7}ceased to arrive. He{8}has never been heard{8}from since.
+[17] Several dozen years{8}later, he once again{8}returned to Salrath{8}to live out his{6}{7}remaining years{8}peacefully.
+[18] After the war's end,{8}he returned to{8}Salrath where his{8}family was waiting.
+[19] He devoted himself{8}night and day to{8}seeing Salrath{8}prosper.
+[20] But over time, his{8}tireless devotion to{8}overwork caught up{8}with him and he{6}{7}passed away, leaving{8}behind his wife and{8}young daughter.
+[21] Thanks to his{8}efforts, Salrath{8}prospered as much as{8}the capitol of the{6}{7}kingdom. To this day{8}he is remembered in{8}the town.
+[22] However, while on a{8}mountain path, he{8}was attacked by a{8}band of robbers and{6}{7}never returned to{8}Salrath to live out{8}his dream...
+[23] He lived out his{8}life peacefully with{8}his family.
+[24] At the request of{8}Ledin, Taylor became{8}the Captain of the{8}Baldea navy.
+[25] While he helped{8}establish an{8}invincible fleet, he{8}himself fell to a{6}{7}poison arrow during{8}a battle with{8}another sea power.
+[26] His abilities in{8}naval combat were{8}unparalleled and{8}under his guidance,{6}{7}Baldea developed an{8}invincible fleet.{6}{7}Thanks to his many{8}battles, Baldea{8}began to gain huge{8}profit from their{6}{7}marine control.
+[27] With Isacc dead, he{8}left the kingom to{8}return to his life{8}as a pirate.
+[28] However, his life{8}met an early end{8}thanks to a mutinous{8}crew member.
+[29] Over years of{8}targetting cargo{8}ships and other{8}pirates, it's said{6}{7}he gained an immense{8}fortune.
+[30] In order to master{8}the way of the{8}sword, she left the{8}kingdom on a{6}{7}journey.{6}{7}As she became more{8}confident, one day{8}she tried to{8}confront a group of{6}{7}evil wizards{8}terrorizing the{8}western lands.
+[31] However, Narm{8}overestimated her{8}abilities and met{8}with a death most{6}{7}cruel.
+[32] Having won the{8}fierce battle, she{8}obtained great fame{8}and treasure.{6}{7}After that, it's{8}said she became the{8}fencing instructor{8}of a country.
+[33] Feeling her power{8}was insufficent in{8}the last battle, she{8}left on a journey to{6}{7}strengthen herself..
+[34] While winning{8}numerous fights, she{8}could not help but{8}feel her own{6}{7}strength was{8}limited.{6}{7}Distraught, she{8}disappeared from{8}public life.
+[35] While winning{8}numerous fights, she{8}could not help but{8}feel her own{6}{7}strength was{8}limited.{6}{7}She cast off the way{8}of the sword and{8}lived out her life{8}as a normal woman.{6}{7}It was said she led{8}a most happy life.
+[36] Thanks to Ledin,{8}Lance battled the{8}demons of Velzeria.{6}{7}However, after the{8}battle, he was never{8}heard from again.
+[37] After the fierce{8}battle against the{8}demons in Velzeria,{8}he developed amnesia{6}{7}due to a severe{8}injury.
+[38] However, he{8}recovered his memory{8}when he again met{8}Narm, and together{6}{7}they revived the{8}kingdom of Kalxath{8}with a new{8}generation.
+[39] However, he{8}recovered his memory{8}when he again met{8}Narm. After this, he{6}{7}took on two new{8}pupils to instruct{8}in swordplay.
+[40] Eventually, it was{8}said that he married{8}her and lived a long{8}and happy life.
+[41] She returned to{8}Baldea and married{8}Ledin.
+[42] That spring, the{8}long-awaited first{8}prince was born.{8}However, she lost{6}{7}her own life giving{8}birth...
+[43] That spring, the{8}long-awaited first{8}prince was born.{6}{7}Now she is living{8}happily with Ledin{8}and their son.
+[44] After the battle,{8}she returned to her{8}pilgrimage.
+[45] However, during her{8}harsh travels, she{8}was gravely wounded.{6}{7}In time, a fever{8}overtook her, and{8}she passed away...
+[46] During her{8}pilgrimage, she{8}visited the{8}beautiful mountains{6}{7}to the north of{8}Baldea.{6}{7}Reminded of{8}bittersweet{8}memories, her heart{8}sank and she lived{6}{7}out the remainder of{8}her life quietly in{8}a monastery.
+[47] After becoming king,{8}he again sealed{8}Langrisser.{6}{7}To ensure such wars{8}never rocked the{8}lives of man again,{8}he began a campaign{6}{7}to unify the{8}continent.
+[48] The Baldean troops{8}were easily the{8}strongest in the{8}land, and all{6}{7}kingdoms were soon{8}brought under their{8}power.{6}{7}After that, peace{8}reigned for several{8}hundred years.
+[49] However, without{8}enemy resistance,{8}there were few wars{8}and the power of the{6}{7}kingdom was never{8}realized...
+[50] 
+[51] 
+
+@@ S18 SEC5  (dialogue)  [49 messages]
+[0] It looks like this{8}might be an{8}underground temple.
+[1] What?! We're{8}surrounded by{8}enemies!
+[2] What simpletons...{6}{7}To have blundered{8}into my trap so{8}predictably.
+[3] Arrr... this fight{8}be just beginnin'!{6}{7}Ye best give up!{8}Unless ya fancy{8}ending up like yer{8}mate, Nagya?
+[4] Nagya? Hmph... "End{8}up like Nagya," you{8}say?{6}{7}That man was but an{8}expendable tool,{8}easily replaced.{6}{7}All I need is{8}another passing fool{8}to cast my magic{8}upon.
+[5] You are the lowest{8}scum humanity has to{8}offer!
+[6] Human desire is such{8}a potent catalyst{8}for my magic.{6}{7}If I recall, I once{8}incited a man... Ah,{8}yes, Kaiser Digos of{8}Dalsis. I had him{6}{7}steal Langrisser.{6}{7}He hadn't the{8}faintest idea he'd{8}become a puppet. It{8}was quite{6}{7}entertaining while{8}it lasted.
+[7] ... You... You...{8}fiend! Do you have{8}ANY idea how much{8}suffering you have{6}{7}caused!
+[8] Spare me your{8}platitudes!{6}{7}I tire of this{8}useless{8}conversation.{8}Farewell, my{6}{7}"heroic" friends.
+[9] Hurry!{6}{7}He may try to put{8}another curse on one{8}of us!
+[10] Miserable fools!{6}{7}You shall dance in{8}the palm of my hand{8}until the very{8}moment you perish!
+[11] I'll never be{8}defeated!
+[12] How pathetic.{6}{7}Perhaps now you{8}grasp the utter{8}futility of your{8}existence.
+[13] Guah!{6}{7}This is the end...
+[14] Take this!
+[15] Maybe I need a few{8}more years of{8}studying the{8}sword...?
+[16] You filthy bastards!
+[17] It's no use!{6}{7}I can't move my{8}feet!
+[18] Even my patience has{8}its limits!
+[19] Eeeek!
+[20] Ye'll go down in a{8}trice!!
+[21] Guh...{6}{7}I've run aground!
+[22] I won't let you have{8}our world!
+[23] Aaah...
+[24] Prepare to die!
+[25] This is the end of{8}the line for me...
+[26] I will not allow you{8}to do as you please{8}with our world!
+[27] This will not do!
+[28] Are you challenging{8}me?
+[29] H-How...{6}{7}How did I lose?!
+[30] Hyaaa! You pest!
+[31] No way! Impossible!{8}Uwaaa!
+[32] Huh?{6}{7}You want to fight{8}me?
+[33] Uwaaaa!clsr> Stop{8}it, please!
+[34] By my hand, I'll{8}deliver you into{8}eternal slumber!
+[35] M... Master{8}Böser...!
+[36] Be good and die for{8}me.
+[37] I went as far as I{8}could...
+[38] Very well. I will{8}end your life if you{8}wish it.
+[39] Kyaaa!
+[40] I'll murder you all!
+[41] Uweeee!{6}{7}I've been{8}defeated...
+[42] Shall I make you my{8}thralls?{6}{7}The world of{8}darkness is{8}delightful... you{8}shall see!
+[43] It's too late, you{8}insects. Lord Böser{8}has already begun{8}the revival of our{6}{7}ancient god...{6}{7}Ungh! Guwaaaa!
+[44] Your Highness, we{8}cannot waste another{8}moment!
+[45] Your Highness, we{8}cannot waste another{8}moment!
+[46] Lord {2}, I've{8}found a stairway{8}descending into the{8}darkness!
+[47] Your Highness, I{8}found a stairway{8}descending into the{8}darkness!
+[48] Right, let's split{8}into two groups.{6}{7}We'll find Böser...{8}and stop his plans!
+
+@@ S18 SEC6  (misc)  [9 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of Nicolis
+[4] 
+[5] 
+[6] 
+[7] 
+[8] 
+
+@@ S18 SEC7  (summary)  [1 messages]
+[0] Scenario-19 "The{8}Underground Sanctuary"{6}{7}To allow everyone to{8}continue their{8}assault, Lance stayed{8}behind, alone, to curb{8}the enemy's attack.{8}Vowing not to waste{6}{7}his sacrifice, Ledin{8}rushed onward to the{8}underground sanctuary.{6}{7}However, the agent of{8}evil, Nicolis, had{8}already surrounded the{8}area and was awaiting{8}them.{6}{7}Winning Conditions -{8}Defeat of Nicolis{8}Losing Conditions -{8}Death of Ledin{6}{7}
+
+@@ S19 SEC5  (dialogue)  [68 messages]
+[0] This is the deepest{8}part of the temple.
+[1] Ahh, the pitiable{8}mortals. It's quite{8}impressive that{8}you've made it this{6}{7}far.
+[2] Böser!{6}{7}After we destroy{8}you, we'll seal you{8}so you can never be{8}resurrected again!
+[3] Hmph!{6}{7}I was revived by the{8}power of darkness.To{8}one who has{8}transcended{6}{7}humanity, feeble{8}mortals like you are{8}but gnats.{6}{7}Are you really{8}foolish enough to{8}fight me? Try as you{8}might, your fate{6}{7}lies in hell!{6}{7}HA HA HA HA!
+[4] Let's end this! All{8}forces, charge!
+[5] Watch closely, for{8}this is the day{8}darkness shall once{8}again be sealed!
+[6] With that level of{8}ability... I'm{8}surprised that you{8}managed to make it{6}{7}this far!
+[7] Terrible... I was{8}just one step{8}short...
+[8] I shall see this{8}through to the end!
+[9] To fall now, of all{8}times... Forgive{8}me...{6}{7}I am bested.
+[10] Conceited bastard!{8}How dare you turn{8}your blade at me!
+[11] Damn... I'm{8}finished. Win this{8}one for me!
+[12] Ah!
+[13] Kyaaaah!{6}{7}L-{2}....!
+[14] Fall back! You're{8}too injured to{8}continue this fight!{6}{7}I can't see you die!
+[15] O-Okay!
+[16] Think ye to escape{8}me? Ha! Not so fast,{8}my heartie!
+[17] Bilge! Not now! How{8}can I be beaten by{8}such landlubbers...!{6}{7}Damn! I'll not sink{8}today. Retreat!
+[18] I won't let myself{8}be defeated here!
+[19] I did the best I{8}could...{6}{7}Maybe it's time for{8}me to rest for a{8}while...!
+[20] Your evil ambition{8}ends here!
+[21] I can't go on...{8}Everyone... I'm{8}sorry!
+[22] Forward! Break their{8}lines!
+[23] It's useless... I{8}must withdraw.
+[24] I won't let you go{8}any further!
+[25] I won't die!{6}{7}I... won't... guh...{8}guwaa!
+[26] What fools! Do you{8}think we'll ever{8}allow you to live if{8}you defy the god of{6}{7}darkness?
+[27] God of darkness! I{8}offer you my life!
+[28] Prepare yourself!
+[29] How could you beat{8}me?!{6}{7}No matter. You will{8}not escape alive!{6}{7}HA HA HA HA HA...
+[30] Don't get cocky!
+[31] Kuh... how could I{8}be beaten...{6}{7}Gwaaa!
+[32] Do you think to{8}defeat me?!
+[33] Even if you defeat{8}me, your destiny{8}ends here...{6}{7}Guyaa!
+[34] Your life is mine!{8}Die!!!
+[35] God of darkness!{6}{7}I call on you to{8}give these people a{8}hideous death!
+[36] The power of{8}darkness will be{8}mine, and then, I{8}will become a god!
+[37] Come, mortals! Savor{8}my full power with{8}your flesh!
+[38] Return to the{8}darkness from where{8}you came, Böser!
+[39] Hah! You're too{8}late.{6}{7}Now, the seal that{8}bound the powers of{8}darkness has already{8}been broken!{6}{7}FWA HA HA HA HA...
+[40] W-What?!{6}{7}What's this{8}vibration?
+[41] Impossible!{6}{7}I'm... I'm...{8}Uwaaaaah!
+[42] I am called Chaos.{6}{7}The hour is come,{8}and I shall fulfill{8}the purpose ordained{8}unto me.
+[43] Th-This is the{8}source of the powers{8}of darkness?!
+[44] Th-This is darkness{8}incarnate?!
+[45] I am a force created{8}when the foundations{8}of the earth were{8}laid.{6}{7}Since time{8}innumerable, my{8}purpose has been to{8}create discord and{6}{7}conflict in the{8}world of man.
+[46] What do you mean by{8}"discord"?
+[47] I stay the hand of{8}stagnation:{6}{7}for without{8}conflict, and{8}without war, yea,{8}without strife, the{6}{7}world withers, and{8}cannot grow.{6}{7}I devote the earth{8}to destruction to{8}ensure it may be{8}born anew.
+[48] I will not permit{8}such a thing!
+[49] I won't let you do{8}it!
+[50] Defiance of this{8}world's laws shall{8}not be permitted.{6}{7}All that would{8}hinder the{8}maintenance of chaos{8}shall be swept away{6}{7}into nothingness.
+[51] You think you can?!{6}{7}Demon! I'll seal you{8}once again with{8}Langrisser!
+[52] O Descendants of{8}Light, wielders of{8}Langrisser...{6}{7}Come, put me to the{8}test--- See if it is{8}possible to stay my{8}hand.{6}{7}Do you think you{8}have the power to{8}stop me? I doubt it.{6}{7}You shall be{8}destroyed.
+[53] I'll destroy you!
+[54] You're finished!{6}{7}Disappear for{8}eternity, Chaos!
+[55] From everlasting to{8}everlasting, I am.{8}There is no end to{8}me; I am inevitable.
+[56] What d'ye say?!
+[57] This is but one of{8}the times I have{8}manifested in this{8}world.{6}{7}From times more{8}ancient than memory,{8}I have existed to{8}guide the chaos of{6}{7}this world.
+[58] Then... what have we{8}been fighting this{8}whole time?!{6}{7}Creation itself...?!
+[59] No. Even if that is{8}true, we will not{8}submit to chaos.{8}Only order can lead{6}{7}to peace.
+[60] True. Order is the{8}opposing force of{8}this world, and it{8}brings stability.{6}{7}Yet when all is made{8}stable stagnation{8}begins.{6}{7}It stifles all{8}progress. It cannot{8}create nor birth.
+[61] So you are saying{8}chaos is a necessary{8}element of creation?
+[62] That is so.{6}{7}Yet in his folly,{8}man abuses the power{8}of chaos for his{8}selfish desires.
+[63] We're different than{8}that!
+[64] Hear me.{6}{7}Among all the{8}creatures, only man{8}is granted the{8}powers of order and{6}{7}chaos alike.{6}{7}Order is reflected{8}by the light and{8}chaos by the dark.
+[65] Are you... really a{8}god?
+[66] My daughter. The{8}answer to that{8}question lies within{8}your heart.{6}{7}Should the world{8}lean toward order or{8}chaos, and the{8}balance be{6}{7}broken---then yes.{6}{7}I shall manifest in{8}this realm once more{8}as a god.{6}{7}For now, the scales{8}are set in your{8}favor.{6}{7}I return once more{8}to my slumber.{6}{7}Farewell...{8}Descendants of{8}Light.
+[67] 
+
+@@ S19 SEC6  (misc)  [10 messages]
+[0] Winning Conditions
+[1] Losing Conditions
+[2] - Death of {2}
+[3] - Defeat of all{6}{7}enemies
+[4] 
+[5] 
+[6] 
+[7] 
+[8] 
+[9] 
+
+@@ S19 SEC7  (summary)  [3 messages]
+[0] Scenario-20 "Seal of{8}Evil"{6}{7}After the defeat of{8}Nicolis, Ledin and the{8}descendants of light{8}struggled onward to{8}the deepest point of{8}the temple.{6}{7}However, the ceremony{8}to revive the god of{8}darkness and death,{8}Chaos, had alreay{8}begun. Now, in this{8}ancient temple of{6}{7}darkness, the last{8}battle between the{8}descendants of light{8}and the children of{8}darkness has begun.{6}{7}Winning Conditions -{8}Defeat of all enemies{8}Losing Conditions -{8}Death of Ledin{6}{7}
+[1] 
+[2] 
+
+@@ S20 SEC5  (quiz-dialogue)  [76 messages]
+[0] Welcome to El Sallia.{8}My name is Lushiris.{8}As the Goddess of{8}Light, I summoned you{6}{7}from the land below.
+[1] Our world has once{8}again become exposed{8}to the threat of an{8}ancient darkness.
+[2] Long have I awaited{8}the appearance of one{8}so courageous as you.
+[3] In order to see if{8}you can truly save{8}our world, I have{8}some questions I must{6}{7}ask you.
+[4] So then, Ledin,{8}please answer my{8}questions with an{8}honest heart.
+[5] Welcome to Masaya{8}World! My name is O.{8}You've been invited{8}into Masaya's holy{6}{7}garden.
+[6] It felt like{8}mastering this game{8}took forever, didn't{8}it?
+[7] I've been waiting{8}around for a hellla{8}long time for someone{8}with your guts to{6}{7}show up.
+[8] In order to see{8}whether you can save{8}this world or note, I{8}have some questions{6}{7}for you.
+[9] So anyway, Ledin,{8}please try to answer{8}them.
+[10] If the world{8}collapses into crisis{8}and ruin, what will{8}save us?
+[11] Great gods
+[12] Rich knowledge
+[13] My power
+[14] What do you look for{8}in a unit under your{8}command?
+[15] Powerful combat{8}skills
+[16] Complete obedience
+[17] High morale
+[18] What do you desire in{8}an ideal unit?
+[19] My power is enough
+[20] Impenetrable defense
+[21] Power to destroy
+[22] When confronted by{8}being of evil, how do{8}you perceive it?
+[23] A wicked enemy
+[24] A being to worship
+[25] Something not to be{8}trifled with
+[26] For what purpose do{8}you exist in this{8}world?
+[27] To protect the ones I{8}love
+[28] To strengthen myself
+[29] To follow my dreams
+[30] An ally unit has been{8}encircled by the{8}enemy. But you're in{8}a dangerous position{6}{7}as well.{6}{7}What will you do?
+[31] Order a full retreat
+[32] Call for{8}reinforcements
+[33] Rush to the unit's{8}aid
+[34] What do you strive to{8}obtain in life?
+[35] Knowledge
+[36] Wealth
+[37] Power
+[38] If you obtained great{8}power, what would you{8}do with it?
+[39] Protect the people
+[40] Rule over all
+[41] Carry out justice
+[42] What is love to you?
+[43] Something mutually{8}given
+[44] Something received
+[45] A source of infinite{8}power
+[46] What do you desire in{8}this world?
+[47] Love, hope and dreams
+[48] Free will
+[49] Order and unity
+[50] What ability must the{8}ruler of a country{8}possess?
+[51] Charisma
+[52] Decisiveness
+[53] Power to take action
+[54] What do you think{8}makes one a hero?
+[55] An unyielding spirit
+[56] The power to lead{8}others
+[57] Courage
+[58] You're a boy, aren't{8}you?
+[59] No, a romantic
+[60] No, a burning spirit
+[61] No, a man of steel
+[62] At the start of a{8}battle, what skills{8}do you require the{8}most?
+[63] Tactical knowledge
+[64] Calm judgement
+[65] Mighty power
+[66] What kind of unit{8}would you most like{8}under your command?
+[67] A small, elite force
+[68] Power in numbers
+[69] I alone am enough
+[70] Lastly, for what{8}purpose do you fight?
+[71] For glory and honor
+[72] To protect my land
+[73] To protect the ones I{8}love
+[74] 
+[75] 
+
+@@ S20 SEC6  (quiz-misc)  [18 messages]
+[0] An explanation of{8}this world's tactics{8}may aid you on your{8}quest.
+[1] Would you like an{8}explanation?
+[2] Very well then, I'll{8}teach you the basics{8}of battle tactics.{6}{7}Your units consist of{8}commanders and{8}soldiers.{6}{7}The commanders{8}include yourself and{8}your companions.{6}{7}Soldiers must be{8}hired for at the{8}start of every stage.{6}{7}Purchasing troops is{8}a necessary{8}preparation for{8}battle.
+[3] Would you like me to{8}explain Command{8}Range?
+[4] When battle actually{8}begins, try to keep{8}soldiers in the{8}vicinity of their{6}{7}commander.{6}{7}The blinking area{8}around the commander{8}is called the Command{8}Range.{6}{7}Soldiers within this{8}zone receive a bonus{8}to their Attack and{8}Defense statistics.{6}{7}It is very dangerous{8}for a lone soldier{8}unit to enter combat{8}when outside the{6}{7}range.
+[5] Would you like me to{8}explain troop HP{8}recovery?
+[6] A unit adjacent to{8}its commander will{8}recover 3 HP at the{8}start of every turn.{6}{7}The only other way to{8}recover unit HP is by{8}using magic.{6}{7}Also remember, as HP{8}decreases, so does{8}the strength of a{8}unit's attack.
+[7] Would you like me to{8}explain commander HP{8}recovery?
+[8] A commander can{8}regain 3 HP if you{8}select the Heal{8}command.{6}{7}You may also recover{8}2 MP by doing this.
+[9] Would you like an{8}explanation of troop{8}affinity?
+[10] Each unit type has{8}its own attribute.{6}{7}Depending on its{8}attribute, it will{8}have an advantage or{8}a disadvantage in{6}{7}combat.{6}{7}Here are some of the{8}basics...{6}{7}Infantry are strong{8}against pikemen, but{8}weak against cavalry.{6}{7}Pikemen are strong{8}against cavalry, but{8}weak against{8}infantry.{6}{7}Cavalry are strong{8}against infantry, but{8}weak against pikemen.{6}{7}Sea units are slow on{8}land but fast in the{8}water.{6}{7}Flying units have{8}excellent mobility,{8}but are incredibly{8}weak to bowmen.{6}{7}Bowmen can attack the{8}enemy from a distance{8}and are strong{8}against flying{6}{7}soldiers.{6}{7}However, they cannot{8}withstand a direct{8}assault and will{8}likely be wiped out.{6}{7}Consider the map, as{8}well as the{8}commanders'{8}arrangement, before{6}{7}hiring your troops.
+[11] Would you like an{8}explanation on how to{8}gain EXP?
+[12] When a troop defeats{8}an enemy unit, some{8}EXP is awarded to its{8}commander.{6}{7}When an enemy{8}commander is{8}defeated, all troops{8}under its command are{6}{7}destroyed as well.{6}{7}However, no EXP will{8}be gained from such{8}kills.{6}{7}That's why it's best{8}to defeat all troops{8}before defeating the{8}commander.
+[13] Would you like an{8}explanation on how to{8}position your{8}Commanders?
+[14] Before conducting{8}your sortie, all your{8}Commander units must{8}be positioned on the{6}{7}map.{6}{7}Commanders to be{8}positioned will have{8}their names shown in{8}bright white.{6}{7}Also, depending on{8}the stage there may{8}be times when the{8}arrangement is fixed.{6}{7}In this case, you{8}can't position{8}commanders, but you{8}can still purchase{6}{7}troops and items.
+[15] You should have a{8}good understanding of{8}common tactics by{8}now.{6}{7}Don't forget to hire{8}troops.{6}{7}A single unit may{8}mean the difference{8}between victory or{8}defeat...
+[16] Well then, I hope to{8}see you perform your{8}best.
+[17] 

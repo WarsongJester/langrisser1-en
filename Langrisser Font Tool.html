@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Langrisser I — Font Tool</title>
+<style>
+  :root{--bg:#12121c;--pan:#1c1c2b;--ink:#e8e8f2;--acc:#ffd24a;--acc2:#6fb2ff;--line:#33334d;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,Segoe UI,Roboto,sans-serif}
+  header{padding:16px 20px;border-bottom:1px solid var(--line)}
+  h1{margin:0;font-size:18px}
+  .sub{color:#a6a6c0;font-size:12px;margin-top:4px}
+  main{display:grid;grid-template-columns:350px 1fr;min-height:calc(100vh - 62px)}
+  .panel{padding:16px 18px;border-right:1px solid var(--line);overflow:auto;max-height:calc(100vh - 62px)}
+  .stage{padding:16px 18px;overflow:auto;max-height:calc(100vh - 62px)}
+  .step{background:var(--pan);border:1px solid var(--line);border-radius:10px;padding:13px;margin-bottom:13px}
+  .step h2{margin:0 0 9px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--acc)}
+  label{display:block;font-size:12px;color:#b8b8d0;margin:9px 0 3px}
+  input[type=file]{width:100%;font-size:12px}
+  input[type=range]{width:100%}
+  input[type=text],textarea{width:100%;padding:6px 8px;background:#0e0e16;border:1px solid var(--line);color:var(--ink);border-radius:6px;font-family:inherit}
+  textarea{resize:vertical;min-height:60px}
+  .row{display:flex;gap:10px;align-items:center}
+  .row .val{width:42px;text-align:right;color:var(--acc2);font-variant-numeric:tabular-nums}
+  button{background:var(--acc);color:#20200a;border:0;border-radius:8px;padding:9px 13px;font-weight:600;cursor:pointer;font-size:13px}
+  button.secondary{background:#2a2a40;color:var(--ink)}
+  button.tiny{padding:5px 9px;font-size:12px}
+  button:disabled{opacity:.4;cursor:not-allowed}
+  .chip{display:inline-block;background:#0e0e16;border:1px solid var(--line);border-radius:20px;padding:4px 10px;margin:3px 4px 0 0;font-size:12px;cursor:pointer}
+  .chip.active{border-color:var(--acc);color:var(--acc)}
+  .chip.fft{border-color:var(--acc2);color:var(--acc2)}
+  .chip.fft.active{background:#20304a}
+  canvas{image-rendering:pixelated}
+  .previewbox{background:#3a4a72;border:2px solid #cfd0f0;border-radius:8px;padding:12px;display:inline-block;margin-top:6px}
+  .glyphs{background:#0e0e16;border:1px solid var(--line);border-radius:8px;padding:8px;margin-top:8px;overflow:auto}
+  #sheet{cursor:pointer}
+  .note{font-size:12px;color:#9a9ab8;margin-top:8px}
+  .ok{color:#7bd88f}.err{color:#ff8080}
+  a.dl{display:inline-block;margin-top:8px}
+  code{background:#0e0e16;padding:1px 5px;border-radius:4px;color:var(--acc2)}
+  .bar{height:6px;background:#0e0e16;border-radius:4px;overflow:hidden;margin-top:8px;display:none}
+  .bar>div{height:100%;width:0;background:var(--acc);transition:width .1s}
+  .editwrap{display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap}
+  #editCv{background:#0e0e16;border:1px solid var(--line);border-radius:6px;cursor:crosshair;touch-action:none}
+  .edithead{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+  .curchar{font-size:22px;color:var(--acc);min-width:24px;text-align:center;background:#0e0e16;border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Langrisser I — Font Tool</h1>
+  <div class="sub">Swap, tweak, and preview the English dialogue font (defaults to the Langrisser IV font), then patch your disc. Everything runs locally in your browser — nothing is uploaded.</div>
+</header>
+<main>
+  <div class="panel">
+    <div class="step">
+      <h2>1 · Choose a font</h2>
+      <div id="chips"></div>
+      <label>…or upload your own <b>.ttf / .otf</b></label>
+      <input type="file" id="fontFile" accept=".ttf,.otf,.woff,.woff2">
+      <label>System font by name (optional)</label>
+      <input type="text" id="fontName" placeholder="e.g. Consolas, Verdana">
+    </div>
+    <div class="step" id="adjustStep">
+      <h2>2 · Adjust <span style="color:#7f7f9a;text-transform:none;letter-spacing:0">(TrueType fonts only)</span></h2>
+      <label>Size <span class="val" id="vSize"></span></label>
+      <div class="row"><input type="range" id="size" min="8" max="16" step="1" value="12"></div>
+      <label>Vertical position <span class="val" id="vY"></span></label>
+      <div class="row"><input type="range" id="yoff" min="-2" max="6" step="1" value="1"></div>
+      <label>Horizontal position <span class="val" id="vX"></span></label>
+      <div class="row"><input type="range" id="xoff" min="-2" max="4" step="1" value="0"></div>
+      <label>Boldness (threshold) <span class="val" id="vT"></span></label>
+      <div class="row"><input type="range" id="thr" min="40" max="200" step="5" value="110"></div>
+      <label><input type="checkbox" id="bold"> Force bold</label>
+      <div class="note">Changing these re-renders the font and discards manual pixel edits.</div>
+    </div>
+    <div class="step">
+      <h2>3 · Patch your disc</h2>
+      <label>Your <b>Track 1 .bin</b> (the English WIP disc)</label>
+      <input type="file" id="binFile" accept=".bin">
+      <button id="patchBtn" disabled>Build patched .bin</button>
+      <div class="bar" id="bar"><div></div></div>
+      <div class="note" id="status"></div>
+    </div>
+    <div class="note">Tip: keep your original .bin as a backup. Only the one font sector is rewritten; the script, code and all other checksums are untouched.</div>
+  </div>
+  <div class="stage">
+    <div class="step">
+      <h2>Preview</h2>
+      <label>Type your own message (use blank lines to separate — each line is one text-box line)</label>
+      <textarea id="msg">King Illzach! The
+castle has been surrounded!
+Pay me no mind. I am not
+so easily felled.
+Yes  No  Save?  MV+2  0123456789</textarea>
+      <div class="previewbox"><canvas id="prev" width="520" height="170"></canvas></div>
+    </div>
+    <div class="step">
+      <h2>Edit a letter</h2>
+      <div class="edithead">
+        <span>Editing:</span><span class="curchar" id="curChar">A</span>
+        <input type="text" id="pickChar" maxlength="1" style="width:52px;text-align:center" placeholder="char">
+        <button class="tiny secondary" id="clearGlyph">Clear</button>
+        <button class="tiny secondary" id="revertGlyph">Revert</button>
+        <span class="note" style="margin:0">Click / drag on the grid to toggle pixels. Or click any letter in the sheet below.</span>
+      </div>
+      <div class="editwrap">
+        <canvas id="editCv" width="288" height="288"></canvas>
+        <div>
+          <div class="note" style="margin-top:0">Grid = one 12×12 glyph tile. Left of the cell is where letters start; the game advances 8 pixels per character.</div>
+          <div class="note">The dashed line marks the 8-pixel advance — keep letters left of it to avoid overlap.</div>
+        </div>
+      </div>
+    </div>
+    <div class="step">
+      <h2>Character set (click a glyph to edit)</h2>
+      <div class="glyphs"><canvas id="sheet" width="640" height="150"></canvas></div>
+    </div>
+  </div>
+</main>
+
+<script>
+// ================= glyph slot map =================
+const SLOTS = {" ": 84, "0": 94, "1": 85, "2": 86, "3": 87, "4": 88, "5": 89, "6": 90, "7": 91, "8": 92, "9": 93, "A": 0, "B": 1, "C": 2, "D": 3, "E": 4, "F": 5, "G": 6, "H": 7, "I": 8, "J": 9, "K": 10, "L": 11, "M": 12, "N": 13, "O": 14, "P": 15, "Q": 16, "R": 17, "S": 18, "T": 19, "U": 20, "V": 21, "W": 22, "X": 23, "Y": 24, "Z": 25, "a": 26, "b": 27, "c": 28, "d": 29, "e": 30, "f": 31, "g": 32, "h": 33, "i": 34, "j": 35, "k": 36, "l": 37, "m": 54, "n": 73, "o": 74, "p": 75, "q": 76, "r": 77, "s": 78, "t": 79, "u": 80, "v": 81, "w": 82, "x": 83, "y": 108, "z": 117, "_": 154, "!": 38, "\"": 39, "#": 40, "$": 41, "%": 42, "&": 43, "'": 44, "(": 45, ")": 46, "*": 47, "+": 48, ",": 49, "-": 50, ".": 51, "/": 52, ":": 53, ";": 55, "<": 56, "=": 57, ">": 58, "?": 59, "@": 60, "[": 61, "\\": 62, "]": 63, "^": 64, "`": 65, "{": 66, "|": 67, "}": 68, "~": 69, "ö": 70, "é": 71, "ü": 72, "ä": 95, "ë": 96, "ï": 97, "á": 98, "í": 99, "ó": 100, "ú": 101, "è": 102, "à": 103, "ì": 104, "ò": 105, "ù": 106, "ê": 107, "â": 109, "î": 110, "ô": 111, "û": 112, "ñ": 113, "å": 114, "ç": 115, "Ö": 116, "Ü": 118, "Ä": 119, "É": 120, "Å": 121, "Ç": 122, "Ñ": 123};
+const CHARS = Object.keys(SLOTS);
+const FONT_LBA=758, SECTOR=2352, HDR=24, GLYPH_BYTES=18;
+
+// ===== embedded Langrisser IV font (glyph tiles 0..154, 18 bytes each) =====
+const FFT_B64="AAcAiAiA+AiAiAiAiAAAAAAAAA8AiAiA8AiAiAiA8AAAAAAAAAcAiAgAgAgAgAiAcAAAAAAAAA8AiAiAiAiAiAiA8AAAAAAAAA+AgAgA4AgAgAgA+AAAAAAAAA+AgAgA4AgAgAgAgAAAAAAAAAcAiAgAuAiAiAiAeAAAAAAAAAiAiAiA+AiAiAiAiAAAAAAAAA+AIAIAIAIAIAIA+AAAAAAAAACACACACACACAiAcAAAAAAAAAiAiAkA4AkAiAiAiAAAAAAAAAgAgAgAgAgAgAgA+AAAAAAAAAiA2A2AqAqAiAiAiAAAAAAAAAiAyAyAqAqAmAmAiAAAAAAAAAcAiAiAiAiAiAiAcAAAAAAAAA8AiAiA8AgAgAgAgAAAAAAAAAcAiAiAiAiAiAmAcACAAAAAAA8AiAiA8AiAiAiAiAAAAAAAAAcAiAgAcACACAiAcAAAAAAAAA+AIAIAIAIAIAIAIAAAAAAAAAiAiAiAiAiAiAiAcAAAAAAAAAiAiAiAiAiAiAUAIAAAAAAAAAiAiAiAiAqAqA+AUAAAAAAAAAiAiAUAIAUAiAiAiAAAAAAAAAiAiAiAUAIAIAIAIAAAAAAAAA+ACAEAIAIAQAgA+AAAAAAAAAAAAAcACAeAiAiAeAAAAAAAAAgAgA8AiAiAiAiA8AAAAAAAAAAAAAcAiAgAgAiAcAAAAAAAAACACAeAiAiAiAiAeAAAAAAAAAAAAAcAiA+AgAiAcAAAAAAAAAGAIAIA+AIAIAIAIAAAAAAAAAAAAAeAiAiAiAeACAiAcAAAAAgAgA8AiAiAiAiAiAAAAAAAAAIAAAYAIAIAIAIAcAAAAAAAAAAAEAAAMAEAEAEAEAkAYAAAAAgAgAiAkA4AkAiAiAAAAAAAAAYAIAIAIAIAIAIAIAAAAAAAAAQAQAQAQAQAQAAAQAAAAAAAAAUAUAAAAAAAAAAAAAAAAAAAAAAAUAUA+AUA+AUAUAAAAAAAAAIAcAqAoAcAKAqAcAIAAAAAAASAqAUAEAIAQAUAqAkAAAAAAAIAUAUAIAUAkAiAkAaAAAAAAAQAQAAAAAAAAAAAAAAAAAAAAAEAIAQAQAQAQAQAIAEAAAAAAAQAIAEAEAEAEAEAIAQAAAAAAAAAAAqAcA+AcAqAAAAAAAAAAAAAAAIAIA+AIAIAAAAAAAAAAAAAAAAAAAAAAAAAIAIAQAAAAAAAAAAAAAAA+AAAAAAAAAAAAAAAAAAAAAAAAAYAYAAAAAAAAAAACAEAEAIAIAQAQAgAAAAAAAAAQAAAAAAAAAQAAAAAAAAAAAAAAA0AqAqAqAqAiAAAAAAAAAIAAAAAAAAAIAQAAAAAAAAAAAAEASH0AiAgf+AgAgBABAGAAAAUAKJEJEJEAEAIAIAQBgOAAAAEHyAEACf8AgAgAgAgBAGAAAcAiACAEAIAAAAAIAAAAAAAAAcAiAuAyA2AuAiAcAAAAAAAAA8AgAgAgAgAgAgA8AAAAAAAAAAkASP8AEAEAEAIAIAQAgHAAAAAAEASAIGAFAIgIQQIQEACAAAEBSBIf8BABAFQJIREDABAAAQAIAEAAAAAAAAAAAAAAAAAAAAOIKIOI4PAIAIAIAIAIMHwAAAOAKP+AEAEAEAIAIAQAgHAAAAAAOAKGOFAEgIQIIQEQCAAAAAOBKBOf8BABAFQJIREDABAAAAAiAcAiAiAiAiAcAAAAAAAAACAEAcAiA+AgAiAcAAAAAAAAAAAiAiAiAiAiAiAeAAAAAAAAAAAAAsAyAiAiAiAiAAAAAAAAAAAAAcAiAiAiAiAcAAAAAAAAAAAAA8AiAiAiA8AgAgAgAAAAAAAAAeAiAiAiAeACACACAAAAAAAAAsAyAgAgAgAgAAAAAAAAAAAAAcAgAcACAiAcAAAAAAAAAAAIA+AIAIAIAIAGAAAAAAAAAAAAAiAiAiAiAiAeAAAAAAAAAAAAAiAiAiAiAUAIAAAAAAAAAAAAAiAiAiAqA+AUAAAAAAAAAAAAAiAUAIAUAiAiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAYAIAIAIAIAIA+AAAAAAAAAcAiACAEAIAQAgA+AAAAAAAAAcAiACAMACACAiAcAAAAAAAAAkAkAkA+AEAEAEAEAAAAAAAAA+AgAgA8ACACAiAcAAAAAAAAAcAiAgA8AiAiAiAcAAAAAAAAAeAiACAEAIAIAIAIAAAAAAAAAcAiAiAcAiAiAiAcAAAAAAAAAcAiAiAeACACAiAcAAAAAAAAAcAiAiAiAiAiAiAcAAAAAAAAAAAiAcACAeAiAiAeAAAAAAAAAAAiAcAiA+AgAiAcAAAAAAAUAIAAAYAIAIAIAIAcAAAAAAAAACAEAcACAeAiAiAeAAAAAAAEAIAAAYAIAIAIAIAcAAAAAAAAACAEAcAiAiAiAiAcAAAAAAAAACAEAiAiAiAiAiAeAAAAAAAAAgAQAcAiA+AgAiAcAAAAAAAAAgAQAcACAeAiAiAeAAAAAAAQAIAAAYAIAIAIAIAcAAAAAAAAAgAQAcAiAiAiAiAcAAAAAAAAAgAQAiAiAiAiAiAeAAAAAAAAAUAIAcAiA+AgAiAcAAAAAAAAAAAAAiAiAiAiAeACACAcAAAAAUAIAcACAeAiAiAeAAAAAAAIAIAAAYAIAIAIAIAcAAAAAAAAAUAIAcAiAiAiAiAcAAAAAAAAAUAIAiAiAiAiAiAeAAAAAAAAAIAyAsAyAiAiAiAiAAAAAAAIAIAUAcACAeAiAiAeAAAAAAAAAAAAAcAiAgAgAiAcAIAYAAAiAcAiAiAiAiAiAiAcAAAAAAAAAAAAA+ACAMAQAgA+AAAAAAAiAiAiAiAiAiAiAiAcAAAAAAAiAcAiAiA+AiAiAiAiAAAAAAAEA+AgAgA4AgAgAgA+AAAAAAAIAcAiAiA+AiAiAiAiAAAAAAAAAcAiAgAgAgAgAiAcAIAYAAAIAiAyAyAqAqAmAmAiAAAAAAAAAAAAAQAQIQEQEQCQCKAMAEAAAAAIwHgBADwEIYEAEDEEoDwAAP8IAP4IAP4IA/+KIJQLgeeAAN85EJ88AJ8YQcQd8qQIQL+AAAABAHADgCAOAHgEEEECIBwAAAABABwOACQD4GkKiTCWCZEAAAAEQI4IIKIMIEIAIAQAQAgAAAAAAAAAAAABABwBAHAJgGQAAA8fABAf8BABA/+BABABADAAAQQR88QQQT+cIz+RIQoQIwYAAAACACwfAEAFwGIMEIEAIBwAAECKSfSkyfSVSfSESKCKCRGAAAgf+SEfeWsf+X8UkX8Ssk+AACACAf8CECECECEEEEEIEQcAAAABAPwCAHsEwIwBQCACAB8AABA/+P4IIP4AA/+v6oKv6gGAAAAAQIQJ4OkMiMiVCTCWEJIAAAAAAAAA4TEMCACACACAMAwAAAABgAAJ4GQAgBADgEQISQcAAQgIgD8ggQgH+IgpoRESeXiAAIEeESEe+SEeUSU+EKESEmMAAAAEIHEcEEAFwGIMEUEUEMYAAAABAf4BAPwBABAPARwRIOAAAAAEACMCwDACAEAIAIAEAD8AA8gFEH+8Qj+iS+SH+ESEebyAAAAIwHgBADwEIYEAEAEAIBwAAAACACITkOSESEQIQIgSgBAAAf+QAQAQAQAf8QAQAQAQAQAAAAAAAAAAAAAP8AAAAAAAAAAAAAAIAEAEAEAEAEAEEEEEIDwAAAAAAAAAAAAAAAAAAAAfgAA";
+function b64bytes(s){const bin=atob(s);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return u;}
+function unpack18(bytes,off){const t=[];for(let y=0;y<12;y++){const r=[];for(let x=0;x<12;x++){const bi=y*12+x;r.push((bytes[off+(bi>>3)]>>(7-(bi&7)))&1);}t.push(r);}return t;}
+
+// ================= verified EDC/ECC (matches disc bit-exact) =================
+const edcLUT=new Uint32Array(256);
+for(let i=0;i<256;i++){let e=i>>>0;for(let k=0;k<8;k++){e=(e&1)?((e>>>1)^0xD8018001):(e>>>1);e>>>=0;}edcLUT[i]=e>>>0;}
+const fLUT=new Uint8Array(256), bLUT=new Uint8Array(256);
+for(let i=0;i<256;i++){let j=((i<<1)^((i&0x80)?0x11D:0))&0xFF;fLUT[i]=j;bLUT[i^j]=i;}
+function edc(sec,start,len){let e=0>>>0;for(let i=0;i<len;i++){e=((e>>>8)^edcLUT[(e^sec[start+i])&0xFF])>>>0;}return e>>>0;}
+function writepq(comb,majc,minc,majm,mini,out,outoff){const size=majc*minc;for(let major=0;major<majc;major++){let index=((major>>1)*majm+(major&1))%size;let a=0,bb=0;for(let minor=0;minor<minc;minor++){const t=comb[index];index+=mini;if(index>=size)index-=size;a^=t;bb^=t;a=fLUT[a];}a=bLUT[(fLUT[a]^bb)&0xFF];out[outoff+major]=a;out[outoff+major+majc]=(a^bb)&0xFF;}}
+function fixForm1(sec){const e=edc(sec,16,2056);sec[2072]=e&0xFF;sec[2073]=(e>>>8)&0xFF;sec[2074]=(e>>>16)&0xFF;sec[2075]=(e>>>24)&0xFF;const ecc=new Uint8Array(276);const cP=new Uint8Array(2064);cP.set(sec.subarray(16,2076),4);writepq(cP,86,24,2,86,ecc,0);const cQ=new Uint8Array(2236);cQ.set(sec.subarray(16,2076),4);cQ.set(ecc.subarray(0,172),2064);writepq(cQ,52,43,86,88,ecc,172);sec.set(ecc,2076);}
+
+// ================= working glyph set (char -> 12x12 int array) =================
+let GLYPHS={};        // current, editable
+let editChar='A';
+let mode='fft';       // 'fft' or 'ttf'
+
+function emptyTile(){return Array.from({length:12},()=>Array(12).fill(0));}
+function loadFFT(){
+  const bytes=b64bytes(FFT_B64);
+  GLYPHS={};
+  for(const ch of CHARS){ const g=SLOTS[ch]; GLYPHS[ch]=g<98?unpack18(bytes,g*18):emptyTile(); }
+}
+
+// ---- TTF rendering into GLYPHS ----
+const rc=document.createElement('canvas'); rc.width=16; rc.height=16; const rx=rc.getContext('2d',{willReadFrequently:true});
+let ttfFamily='Consolas, monospace', ttfBold=true;
+function renderTTF(){
+  const size=+size_.value, yoff=+yoff_.value, xoff=+xoff_.value, thr=+thr_.value;
+  const bold=(ttfBold||boldChk.checked)?'bold ':'';
+  GLYPHS={};
+  for(const ch of CHARS){
+    if(ch===' '){GLYPHS[ch]=emptyTile();continue;}
+    rx.clearRect(0,0,16,16); rx.fillStyle='#fff'; rx.textBaseline='alphabetic';
+    rx.font=`${bold}${size}px ${ttfFamily}`; rx.fillText(ch,xoff,9+yoff);
+    const d=rx.getImageData(0,0,16,16).data; const t=[];
+    for(let y=0;y<12;y++){const r=[];for(let x=0;x<12;x++){r.push(d[(y*16+x)*4+3]>thr?1:0);}t.push(r);}
+    GLYPHS[ch]=t;
+  }
+}
+function packGlyph(t){const b=new Uint8Array(18);for(let y=0;y<12;y++)for(let x=0;x<12;x++){if(t[y][x]){const bi=y*12+x;b[bi>>3]|=0x80>>(bi&7);}}return b;}
+
+// ================= preview =================
+const prev=document.getElementById('prev'), pc=prev.getContext('2d');
+function drawStr(ctx,x,y,str,scale,color){
+  for(const ch of str){ const t=GLYPHS[ch]; if(t){for(let yy=0;yy<12;yy++)for(let xx=0;xx<12;xx++) if(t[yy][xx]){ctx.fillStyle=color;ctx.fillRect(x+xx*scale,y+yy*scale,scale,scale);}} x+=8*scale; }
+}
+function refreshPreview(){
+  pc.fillStyle='#3a4a72'; pc.fillRect(0,0,prev.width,prev.height);
+  const lines=document.getElementById('msg').value.split('\n');
+  let y=8; for(const ln of lines){ drawStr(pc,10,y,ln,3,'#f2f4ff'); y+=42; }
+}
+
+// ================= character sheet =================
+const sheet=document.getElementById('sheet'), sc=sheet.getContext('2d');
+let sheetCells=[]; // {ch,x,y,w,h}
+function refreshSheet(){
+  sc.fillStyle='#0e0e16'; sc.fillRect(0,0,sheet.width,sheet.height);
+  sheetCells=[];
+  const order="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!?.,'\"()+-:;/&";
+  let x=4,y=6,scl=2,cw=8*scl+4,ch=12*scl+6;
+  for(const c of order){
+    if(!(c in GLYPHS)) continue;
+    if(x+cw>sheet.width-4){x=4;y+=ch;}
+    if(editChar===c){sc.fillStyle='#2a2a44';sc.fillRect(x-2,y-2,cw,ch);}
+    const t=GLYPHS[c];
+    for(let yy=0;yy<12;yy++)for(let xx=0;xx<12;xx++) if(t[yy][xx]){sc.fillStyle='#cfe0ff';sc.fillRect(x+xx*scl,y+yy*scl,scl,scl);}
+    sheetCells.push({ch:c,x:x-2,y:y-2,w:cw,h:ch});
+    x+=cw;
+  }
+}
+sheet.addEventListener('click',e=>{
+  const r=sheet.getBoundingClientRect(); const mx=(e.clientX-r.left)*(sheet.width/r.width), my=(e.clientY-r.top)*(sheet.height/r.height);
+  for(const c of sheetCells){ if(mx>=c.x&&mx<c.x+c.w&&my>=c.y&&my<c.y+c.h){ setEditChar(c.ch); break; } }
+});
+
+// ================= pixel editor =================
+const editCv=document.getElementById('editCv'), ec=editCv.getContext('2d');
+const EPX=24; // 12*24 = 288
+function refreshEditor(){
+  ec.fillStyle='#0e0e16'; ec.fillRect(0,0,288,288);
+  const t=GLYPHS[editChar]||emptyTile();
+  // filled pixels
+  for(let y=0;y<12;y++)for(let x=0;x<12;x++){ if(t[y][x]){ec.fillStyle='#f2f4ff';ec.fillRect(x*EPX,y*EPX,EPX,EPX);} }
+  // grid
+  ec.strokeStyle='#2a2a40'; ec.lineWidth=1;
+  for(let i=0;i<=12;i++){ec.beginPath();ec.moveTo(i*EPX+.5,0);ec.lineTo(i*EPX+.5,288);ec.stroke();ec.beginPath();ec.moveTo(0,i*EPX+.5);ec.lineTo(288,i*EPX+.5);ec.stroke();}
+  // 8px advance marker
+  ec.strokeStyle='#ffd24a'; ec.setLineDash([5,4]); ec.beginPath(); ec.moveTo(8*EPX+.5,0); ec.lineTo(8*EPX+.5,288); ec.stroke(); ec.setLineDash([]);
+}
+let drawing=false, drawVal=1;
+function editAt(e){
+  const r=editCv.getBoundingClientRect();
+  const x=Math.floor((e.clientX-r.left)*(288/r.width)/EPX), y=Math.floor((e.clientY-r.top)*(288/r.height)/EPX);
+  if(x<0||x>11||y<0||y>11)return;
+  if(!GLYPHS[editChar])GLYPHS[editChar]=emptyTile();
+  GLYPHS[editChar][y][x]=drawVal;
+  refreshEditor(); refreshSheet(); refreshPreview();
+}
+editCv.addEventListener('pointerdown',e=>{ e.preventDefault();
+  const r=editCv.getBoundingClientRect();
+  const x=Math.floor((e.clientX-r.left)*(288/r.width)/EPX), y=Math.floor((e.clientY-r.top)*(288/r.height)/EPX);
+  const cur=(GLYPHS[editChar]&&GLYPHS[editChar][y]&&GLYPHS[editChar][y][x])||0;
+  drawVal=cur?0:1; drawing=true; editAt(e);
+});
+editCv.addEventListener('pointermove',e=>{ if(drawing)editAt(e); });
+window.addEventListener('pointerup',()=>{drawing=false;});
+document.getElementById('clearGlyph').onclick=()=>{GLYPHS[editChar]=emptyTile();refreshEditor();refreshSheet();refreshPreview();};
+document.getElementById('revertGlyph').onclick=()=>{ // revert this glyph to current source
+  if(mode==='fft'){const bytes=b64bytes(FFT_B64);const g=SLOTS[editChar];GLYPHS[editChar]=g<98?unpack18(bytes,g*18):emptyTile();}
+  else { renderOneTTF(editChar); }
+  refreshEditor();refreshSheet();refreshPreview();
+};
+function renderOneTTF(ch){
+  const size=+size_.value, yoff=+yoff_.value, xoff=+xoff_.value, thr=+thr_.value;
+  const bold=(ttfBold||boldChk.checked)?'bold ':'';
+  if(ch===' '){GLYPHS[ch]=emptyTile();return;}
+  rx.clearRect(0,0,16,16);rx.fillStyle='#fff';rx.textBaseline='alphabetic';rx.font=`${bold}${size}px ${ttfFamily}`;rx.fillText(ch,xoff,9+yoff);
+  const d=rx.getImageData(0,0,16,16).data;const t=[];for(let y=0;y<12;y++){const r=[];for(let x=0;x<12;x++){r.push(d[(y*16+x)*4+3]>thr?1:0);}t.push(r);}GLYPHS[ch]=t;
+}
+function setEditChar(c){ editChar=c; document.getElementById('curChar').textContent=(c===' '?'␣':c); refreshEditor(); refreshSheet(); }
+document.getElementById('pickChar').addEventListener('input',e=>{ const v=e.target.value; if(v&&v in SLOTS) setEditChar(v); });
+
+// ================= font source selection =================
+const PRESETS=[
+  {n:"Langrisser IV (recommended)",fft:true},
+  {n:"Consolas",f:'Consolas, "DejaVu Sans Mono", monospace',b:true},
+  {n:"Verdana Bold",f:'Verdana, sans-serif',b:true},
+  {n:"Segoe UI Bold",f:'"Segoe UI", sans-serif',b:true},
+  {n:"Tahoma",f:'Tahoma, sans-serif',b:true},
+  {n:"Georgia",f:'Georgia, serif',b:true},
+  {n:"Courier New",f:'"Courier New", monospace',b:true},
+];
+function selectFFT(){ mode='fft'; loadFFT(); document.getElementById('adjustStep').style.opacity=.5; refreshAll(); }
+function selectTTF(fam,bold){ mode='ttf'; ttfFamily=fam; ttfBold=bold; document.getElementById('adjustStep').style.opacity=1; renderTTF(); refreshAll(); }
+function refreshAll(){ refreshPreview(); refreshSheet(); refreshEditor(); }
+
+const chips=document.getElementById('chips');
+PRESETS.forEach((p,i)=>{
+  const c=document.createElement('span');
+  c.className='chip'+(p.fft?' fft':'')+(i===0?' active':'');
+  c.textContent=p.n;
+  c.onclick=()=>{ document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active')); c.classList.add('active');
+    if(p.fft) selectFFT(); else selectTTF(p.f,p.b); };
+  chips.appendChild(c);
+});
+
+// controls
+const size_=document.getElementById('size'),yoff_=document.getElementById('yoff'),xoff_=document.getElementById('xoff'),thr_=document.getElementById('thr'),boldChk=document.getElementById('bold');
+const size_v=document.getElementById('vSize'),yoff_v=document.getElementById('vY'),xoff_v=document.getElementById('vX'),thr_v=document.getElementById('vT');
+function updVals(){size_v.textContent=size_.value;yoff_v.textContent=yoff_.value;xoff_v.textContent=xoff_.value;thr_v.textContent=thr_.value;}
+[size_,yoff_,xoff_,thr_].forEach(el=>el.addEventListener('input',()=>{updVals(); if(mode==='ttf'){renderTTF();refreshAll();}}));
+boldChk.addEventListener('change',()=>{ if(mode==='ttf'){renderTTF();refreshAll();} });
+document.getElementById('msg').addEventListener('input',refreshPreview);
+
+document.getElementById('fontFile').addEventListener('change',async e=>{
+  const file=e.target.files[0]; if(!file)return;
+  const buf=await file.arrayBuffer(); const fam='UP_'+Date.now();
+  const ff=new FontFace(fam,buf); await ff.load(); document.fonts.add(ff);
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+  selectTTF(`"${fam}"`,false);
+});
+document.getElementById('fontName').addEventListener('input',e=>{
+  const v=e.target.value.trim(); if(!v)return;
+  document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));
+  selectTTF(`"${v}", sans-serif`,false);
+});
+
+// ================= patch =================
+let binName='', binFileObj=null;
+document.getElementById('binFile').addEventListener('change',e=>{
+  const file=e.target.files[0]; if(!file)return;
+  binName=file.name; document.getElementById('patchBtn').disabled=false;
+  document.getElementById('status').innerHTML='Loaded <code>'+file.name+'</code> ('+(file.size/1048576|0)+' MB). Ready to patch.';
+  binFileObj=file;
+});
+document.getElementById('patchBtn').addEventListener('click',async ()=>{
+  const st=document.getElementById('status'), bar=document.getElementById('bar');
+  try{
+    st.textContent='Reading disc image…'; bar.style.display='block'; bar.firstChild.style.width='15%';
+    const ab=await binFileObj.arrayBuffer(); const bytes=new Uint8Array(ab);
+    bar.firstChild.style.width='45%'; st.textContent='Writing glyphs…';
+    // FONT.DAT bytes -> disc offset (2048 user bytes per 2352-byte sector)
+    const fontOff = o => FONT_LBA*SECTOR + Math.floor(o/2048)*SECTOR + HDR + (o%2048);
+    const touched = new Set();
+    for(const ch of CHARS){
+      const g=SLOTS[ch]; if(g===undefined) continue;
+      const packed=packGlyph(GLYPHS[ch]||emptyTile());
+      for(let i=0;i<18;i++){ const o=g*GLYPH_BYTES+i; bytes[fontOff(o)]=packed[i]; touched.add(Math.floor(o/2048)); }
+    }
+    bar.firstChild.style.width='72%'; st.textContent='Recomputing sector checksums…';
+    for(const s of touched){ const base=(FONT_LBA+s)*SECTOR; fixForm1(bytes.subarray(base, base+SECTOR)); }
+    bar.firstChild.style.width='90%'; st.textContent='Preparing download…';
+    const outName=binName.replace(/\.bin$/i,'')+' [font].bin';
+    const blob=new Blob([ab],{type:'application/octet-stream'}); const url=URL.createObjectURL(blob);
+    const a=document.createElement('a'); a.href=url; a.download=outName; a.className='dl'; a.textContent='⬇ Download '+outName;
+    st.innerHTML='<span class="ok">Done.</span> '; st.appendChild(a); a.click();
+    bar.firstChild.style.width='100%'; setTimeout(()=>bar.style.display='none',800);
+  }catch(err){ st.innerHTML='<span class="err">Error: '+err.message+'</span>'; bar.style.display='none'; }
+});
+
+// ================= init =================
+updVals(); selectFFT(); setEditChar('A');
+</script>
+</body>
+</html>

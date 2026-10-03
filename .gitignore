@@ -1,0 +1,48 @@
+# ---------------------------------------------------------------------------
+# Copyrighted game data — NEVER commit these. Bring your own legally-owned disc.
+# ---------------------------------------------------------------------------
+*.bin
+*.cue
+*.iso
+*.img
+*.7z
+*.zip
+*.rar
+*.tar.gz
+*.tar
+
+# Extracted / modified game assets (contain copyrighted data)
+*.DAT
+*.EXE
+*.BIN
+*.dat
+*.exe
+SYSTEM.BIN
+
+# RAM / VRAM dumps
+*ram*.bin
+*vram*.bin
+
+# Screenshots and debug renders (derived from game graphics)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+
+# Build artifacts / scratch
+work/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Spreadsheets / local working files
+*.xlsx
+
+# ---------------------------------------------------------------------------
+# Exceptions: the distributable patch is diff-only (no game data) — keep it.
+# ---------------------------------------------------------------------------
+!patches/*.xdelta
+!patches/*.bps
