@@ -349,6 +349,99 @@ MENU_ALPHA={
 WHITE=1
 OUTLINE=3
 
+# ======================================================================
+#  Battle-forecast font  (IMG.DAT blob 342)
+# ----------------------------------------------------------------------
+#  The vs / battle-forecast screen draws unit class names with its OWN
+#  renderer (EXE 0x80055610 -> glyph drawer 0x800554bc), which copies 8x8
+#  glyphs out of a code-indexed font that lives in blob 342 at VRAM
+#  (768,0).  Each stored string byte is turned into a cell-code; English
+#  letters land on cells 0x41+ which originally hold katakana, so English
+#  class names come out as garbled kana.  Fix: paint an English alphabet
+#  into those cells.  Cells are 8x8, nibble 1 = glyph, 7 = background.
+#  FC_CODE maps each character to the cell the renderer reads for it.
+# ======================================================================
+FC_BLOB = 342
+FC_CODE = {
+ 'A':0x41,'B':0x42,'C':0x43,'D':0x44,'E':0x45,'F':0x46,'G':0x47,'H':0x48,
+ 'I':0x49,'J':0x4a,'K':0x4b,'L':0x4c,'M':0x4d,'N':0x4e,'O':0x4f,'P':0x50,
+ 'Q':0x51,'R':0x52,'S':0x53,'T':0x54,'U':0x55,'V':0x56,'W':0x57,'X':0x58,
+ 'Y':0x59,'Z':0x5a,
+ 'a':0x5b,'b':0x5c,'c':0x5d,'d':0x5e,'e':0x5f,'f':0x60,'g':0x61,'h':0x62,
+ 'i':0x63,'j':0x64,'k':0x65,'l':0x66,'m':0x4a,'n':0x20,'o':0x6e,'p':0x72,
+ 'q':0x73,'r':0x74,'s':0x75,'t':0x76,'u':0x77,'v':0x78,'w':0x79,'x':0x7a,
+ 'y':0x6c,'z':0x6f,
+}   # NOTE: m & J share cell 0x4a; n shares the attack-"Range" R cell 0x20.
+
+# lowercase 5x7 glyphs (uppercase reuse FONT above)
+FC_LOWER={
+'a':[".....",".....",".###.","....#",".####","#...#",".####"],
+'b':["#....","#....","####.","#...#","#...#","#...#","####."],
+'c':[".....",".....",".####","#....","#....","#....",".####"],
+'d':["....#","....#",".####","#...#","#...#","#...#",".####"],
+'e':[".....",".....",".###.","#...#","#####","#....",".###."],
+'f':["..##.",".#...","#####",".#...",".#...",".#...",".#..."],
+'g':[".....",".####","#...#","#...#",".####","....#",".###."],
+'h':["#....","#....","####.","#...#","#...#","#...#","#...#"],
+'i':["..#..",".....","..#..","..#..","..#..","..#..","..#.."],
+'j':["...#.",".....","...#.","...#.","...#.","#..#.",".##.."],
+'k':["#....","#....","#..#.","#.#..","##...","#.#..","#..#."],
+'l':["..#..","..#..","..#..","..#..","..#..","..#..","..#.."],
+'m':[".....",".....","##.#.","#.#.#","#.#.#","#.#.#","#.#.#"],
+'n':[".....",".....","####.","#...#","#...#","#...#","#...#"],
+'o':[".....",".....",".###.","#...#","#...#","#...#",".###."],
+'p':[".....","####.","#...#","#...#","####.","#....","#...."],
+'q':[".....",".####","#...#","#...#",".####","....#","....#"],
+'r':[".....",".....","#.##.","##..#","#....","#....","#...."],
+'s':[".....",".....",".####","#....",".###.","....#","####."],
+'t':[".#...",".#...","####.",".#...",".#...",".#..#","..##."],
+'u':[".....",".....","#...#","#...#","#...#","#..##",".##.#"],
+'v':[".....",".....","#...#","#...#","#...#",".#.#.","..#.."],
+'w':[".....",".....","#...#","#.#.#","#.#.#","#.#.#",".#.#."],
+'x':[".....",".....","#...#",".#.#.","..#..",".#.#.","#...#"],
+'y':[".....","#...#","#...#","#...#",".####","....#",".###."],
+'z':[".....",".....","#####","...#.","..#..",".#...","#####"],
+}
+def _rows8(bmp):
+    """5x7 '#'/'.' bitmap -> 8x8 int grid, glyph placed at column 1."""
+    out=[]
+    for r in range(8):
+        if r<len(bmp):
+            line=bmp[r]
+            row=[0]+[1 if (c<len(line) and line[c]=='#') else 0 for c in range(5)]+[0,0]
+        else: row=[0]*8
+        out.append(row[:8])
+    return out
+def _paint_forecast(grid):
+    """Paint A-Z then a-z into blob-342 cells (lowercase wins shared cells)."""
+    def put(code,bmp):
+        g8=_rows8(bmp); col=code&0xf; row=code>>4
+        for yy in range(8):
+            for xx in range(8):
+                grid[row*8+yy][col*8+xx]= 1 if g8[yy][xx] else 7
+    for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZ": put(FC_CODE[ch],FONT[ch])
+    for ch in "abcdefghijklmnopqrstuvwxyz": put(FC_CODE[ch],FC_LOWER[ch])
+
+# ----------------------------------------------------------------------
+#  Attack-screen spell-type label 魔法 -> "Magic"  (IMG.DAT blobs 339,340,
+#  two 16x16 kanji graphics drawn side by side).  "Magic" is drawn across
+#  the combined 32x16 area and split back into the two blobs.
+# ----------------------------------------------------------------------
+MAGIC_BLOBS=(339,340)
+def _paint_magic(g339,g340):
+    canvas=[[7]*32 for _ in range(16)]            # bg=7
+    x=1
+    for ch in "Magic":
+        bmp=FONT[ch] if ch.isupper() else FC_LOWER[ch]
+        for r in range(7):
+            line=bmp[r]
+            for c in range(5):
+                if c<len(line) and line[c]=='#': canvas[4+r][x+c]=1
+        x+=6
+    for y in range(16):
+        for xx in range(16):
+            g339[y][xx]=canvas[y][xx]; g340[y][xx]=canvas[y][16+xx]
+
 def _render(word,white=WHITE,outline=OUTLINE):
     canvas=[[0]*32 for _ in range(16)]
     sp=1 if len(word)<=5 else 0
@@ -396,13 +489,15 @@ SYSTEM=[([0xae,0xaf],"SAVE"),      # セーブ
         ([0xb0,0xb1],"LOAD"),      # ロード
         ([0xb2,0xb3,0xb4],"VICTORY"), # 勝利条件
         ([0xb5,0xb6],"CONFIG"),    # ゲーム設定
-        ([0xb7,0xb8],"END")]       # フェイズ終了
+        ([0xb7],"END")]            # フェイズ終了  (END fits one tile; frees 0xb8 for VOICES)
 
 # config submenu: setting-NAME records live at individual offsets in LANG1.EXE
 # (values 高速/通常 are handled in-place via COMPOUNDS above).  (file_off, cells, word)
 CONFIG=[(0x0bd4,[0xb9,0xba],"SPEED"),    # ゲーム設定 -> game speed
         (0x0be0,[0xbb,0xbc],"SCREEN"),   # 表示設定  -> display speed
-        (0x0bec,[0xbd,0xbe],"COMBAT")]   # 戦闘シーン -> battle scene
+        (0x0bec,[0xbd,0xbe],"COMBAT"),   # 戦闘シーン -> battle scene
+        (0x0bf8,[0xb8,0xbf],"VOICES")]   # PCM -> VOICES, compact on freed 0xb8 + spare 0xbf
+                                         # (NOT the P/C/M tiles, so banners stay intact)
 
 # A character (index N) is drawn from 4 consecutive font tiles s1+0..3
 # (s1 = 0x100 + N*4), folded onto screen as 2x2: TL=+0, TR=+1, BL=+2, BR=+3.
@@ -440,7 +535,10 @@ COMPOUNDS=[
     ([0x17,0x18],"SELL"),    # 売却  (sell)
     ([0x39,0x37],"FAST"),    # 高速  (config value: fast speed)
     ([0x3a,0x3b],"NORMAL"),  # 通常  (config value: normal speed)
-    ([0x71,0x6d,0x6f],"VOICES"), # PCM (config) -> compact VOICES (native P/C/M tiles, unused elsewhere)
+    # NOTE: config "PCM"->"VOICES" is NOT done here.  Repainting the P/C/M letter
+    # tiles (0x71,0x6d,0x6f) corrupts the phase/scenario banners, which reuse those
+    # Latin letters.  Instead the audio record is repointed to native V,O,I,C,E,S
+    # tiles (see AUDIO_REC_OFF / _patch_exe_labels) with no tile repaint.
 ]
 def _paint_compounds(grids):
     quad=[(0,0),(8,0),(0,8),(8,8)]
@@ -509,12 +607,22 @@ def apply(bin_path):
                     grids[b][lv+yy][lu+xx]=canvas[cy*8+yy][cx*8+xx]
     _paint_compounds(grids)            # paint English words (prep/equip/shop) onto tiles
     edits={b:_from_grid(decompress(img,offs[b]),grids[b]) for b in (37,38,39)}
+    # battle-forecast font: English class names (blob 342)
+    g342=_to_grid(decompress(img,offs[FC_BLOB]))
+    _paint_forecast(g342)
+    edits[FC_BLOB]=_from_grid(decompress(img,offs[FC_BLOB]),g342)
+    # attack-screen spell-type label 魔法 -> "Magic" (blobs 339,340)
+    g339=_to_grid(decompress(img,offs[MAGIC_BLOBS[0]]))
+    g340=_to_grid(decompress(img,offs[MAGIC_BLOBS[1]]))
+    _paint_magic(g339,g340)
+    edits[MAGIC_BLOBS[0]]=_from_grid(decompress(img,offs[MAGIC_BLOBS[0]]),g339)
+    edits[MAGIC_BLOBS[1]]=_from_grid(decompress(img,offs[MAGIC_BLOBS[1]]),g340)
     new_img=_rebuild(img,edits)
     if len(new_img)>size:
         raise SystemExit("Rebuilt graphics are %d bytes but only %d fit - NOTHING CHANGED."%(len(new_img),size))
     # verify our edit survives a decode round-trip before touching the disc
     v_off=_offs(new_img)
-    for b in (37,38,39):
+    for b in (37,38,39,FC_BLOB)+MAGIC_BLOBS:
         if decompress(new_img,v_off[b])!=edits[b]:
             raise SystemExit("Internal check failed (blob %d) - NOTHING CHANGED."%b)
     padded=new_img+b'\x00'*(nsec*2048-len(new_img))
